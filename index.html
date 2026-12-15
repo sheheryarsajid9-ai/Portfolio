@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sheheryar Sajid | Full-Stack Web, Meta Ads, Custom Apps & AI Solutions</title>
-  <meta name="description" content="Portfolio & Live Case Studies by Sheheryar Sajid — Custom CRMs, AI Sales Assistants, High-Converting Landing Pages, Meta Ads Funnels, and Corporate Platforms." />
+  <title>LaunchGrid | Full-Stack Web, Meta Ads, Custom Apps & AI Solutions</title>
+  <meta name="description" content="LaunchGrid — Portfolio & Live Case Studies: Custom CRMs, AI Sales Assistants, High-Converting Landing Pages, Meta Ads Funnels, and Corporate Platforms." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -636,7 +636,42 @@
     }
 
     /* Live Mini Browser Mockup Header inside each Portfolio Card */
+    .crm-walkthrough-video {
+      position: relative;
+      z-index: 5;
+      width: 100%;
+      height: auto;
+      min-height: 200px;
+      max-height: none;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      display: block;
+      background: #0a0f24;
+      pointer-events: auto;
+      border-radius: 0 0 12px 12px;
+    }
+    .browser-preview.has-video {
+      height: auto !important;
+      min-height: 0;
+      padding: 0;
+      display: block;
+      background: #0a0f24 !important;
+      background-image: none !important;
+    }
+    .browser-preview.has-video::before {
+      display: none !important;
+      content: none !important;
+    }
+    .browser-preview.has-video .browser-top {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      padding: 10px 14px;
+      z-index: 6;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(3,4,11,0.75) 0%, transparent 100%);
+    }
     .browser-preview {
+
       position: relative;
       height: 210px;
       padding: 14px;
@@ -1223,10 +1258,10 @@
   <!-- Floating Glass Navbar -->
   <header class="navbar" id="navbar">
     <a href="#top" class="brand-logo">
-      <div class="brand-badge">SS</div>
+      <div class="brand-badge">LG</div>
       <div class="brand-text">
-        <strong>SHEHERYAR SAJID</strong>
-        <span>Growth &amp; AI Architect</span>
+        <strong>LAUNCHGRID</strong>
+        <span>Web · Ads · Apps · AI</span>
       </div>
     </a>
 
@@ -1383,20 +1418,22 @@
 
         <!-- Project 1: Hotline BPO Cloud Lead CRM -->
         <article class="project-card scroll-reveal" data-category="apps" data-project="crm">
-          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80');">
-            <img class="preview-shot" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+          <div class="browser-preview has-video">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-cyan);">SaaS / Cloud CRM</span>
+              <span class="b-badge" style="color: var(--neon-cyan);">SaaS / Cloud CRM · Walkthrough</span>
             </div>
-            <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: var(--neon-cyan);"></div>
-              <div class="mock-bar" style="width: 48%;"></div>
-              <div class="mock-stats">
-                <div class="mock-stat">Admin / Agent / Buyer</div><div class="mock-stat">Dup Lock</div><div class="mock-stat">PKR Payroll</div>
-              </div>
-            </div>
-            <div class="live-thumb-strip"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=70" alt="" loading="lazy"></div>
+            <video
+              class="crm-walkthrough-video"
+              src="insurance-leads-crm-walkthrough.mp4"
+              controls
+              playsinline
+              preload="auto"
+              controlslist="nodownload"
+              style="display:block; width:100%; background:#0a0f24; border:none;">
+              <source src="insurance-leads-crm-walkthrough.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
           </div>
           <div class="project-body">
             <span class="project-cat">Custom Enterprise Web App</span>
@@ -1970,9 +2007,9 @@
   <footer>
     <div class="container footer-inner">
       <div class="brand-logo">
-        <div class="brand-badge">SS</div>
+        <div class="brand-badge">LG</div>
         <div class="brand-text">
-          <strong>SHEHERYAR SAJID</strong>
+          <strong>LAUNCHGRID</strong>
           <span>Web Dev • Meta Ads • Custom Apps • AI</span>
         </div>
       </div>
@@ -1987,7 +2024,7 @@
       </div>
 
       <div style="font-size: 0.85rem; color: var(--text-muted);">
-        &copy; 2026 Sheheryar Sajid. Crafted for High-Growth Businesses.
+        &copy; 2026 LaunchGrid. Crafted for High-Growth Businesses.
       </div>
     </div>
   </footer>
