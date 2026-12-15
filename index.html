@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LaunchGrid | Digital Systems, Web Apps, Funnels & AI Solutions</title>
-  <meta name="description" content="LaunchGrid — digital systems, custom CRMs, AI sales assistants, high-converting landing pages, Meta Ads funnels, and corporate platforms." />
+  <title>Sheheryar Sajid | Full-Stack Web, Meta Ads, Custom Apps & AI Solutions</title>
+  <meta name="description" content="Portfolio & Live Case Studies by Sheheryar Sajid — Custom CRMs, AI Sales Assistants, High-Converting Landing Pages, Meta Ads Funnels, and Corporate Platforms." />
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -638,13 +638,47 @@
     /* Live Mini Browser Mockup Header inside each Portfolio Card */
     .browser-preview {
       position: relative;
-      height: 195px;
+      height: 210px;
       padding: 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
       overflow: hidden;
+      background-size: cover;
+      background-position: center;
+    }
+    .browser-preview::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(3,4,11,0.35) 0%, rgba(3,4,11,0.75) 100%);
+      z-index: 1;
+    }
+    .preview-shot {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+    .live-thumb-strip {
+      position: absolute;
+      bottom: 12px;
+      left: 14px;
+      right: 14px;
+      z-index: 3;
+      display: flex;
+      gap: 6px;
+    }
+    .live-thumb-strip img {
+      width: 48px;
+      height: 36px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid rgba(255,255,255,0.35);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.45);
     }
     .browser-top {
       display: flex;
@@ -1156,91 +1190,6 @@
     }
     #neon-toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
 
-
-
-    /* LaunchGrid motion system: fluid transitions without changing the original visual identity */
-    html { scroll-behavior: smooth; scroll-padding-top: 110px; }
-    a, button, .project-card, .service-card, .direct-card, .holo-metric, .sim-box,
-    .contact-chip, .brand-badge, .browser-ui-mock, .srv-icon {
-      transition-timing-function: cubic-bezier(.22, 1, .36, 1);
-    }
-    .project-card, .service-card, .direct-card, .holo-metric, .sim-box,
-    .browser-ui-mock, .contact-chip, .srv-icon {
-      transition-duration: .45s;
-    }
-    .project-card:hover .browser-ui-mock { transform: translateY(-5px) scale(1.015); }
-    .mock-bar { position: relative; overflow: hidden; }
-    .mock-bar::after {
-      content: ''; position: absolute; inset: 0; transform: translateX(-120%);
-      background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent);
-      animation: mockShimmer 3.8s ease-in-out infinite;
-    }
-    @keyframes mockShimmer { 0%, 35% { transform: translateX(-120%); } 75%, 100% { transform: translateX(120%); } }
-    .brand-badge { position: relative; isolation: isolate; }
-    .brand-badge::after {
-      content: ''; position: absolute; inset: -5px; border: 1px solid rgba(0,245,255,.55);
-      border-radius: 15px; opacity: 0; transform: scale(.75); z-index: -1;
-      animation: brandPulse 3s ease-out infinite;
-    }
-    @keyframes brandPulse { 0% { opacity: .7; transform: scale(.82); } 100% { opacity: 0; transform: scale(1.45); } }
-
-    /* Animated work map */
-    .work-motion { overflow: hidden; }
-    .work-stage {
-      position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
-      padding: 28px; border: 1px solid rgba(0,245,255,.25); border-radius: var(--radius-xl);
-      background: radial-gradient(circle at 50% 50%, rgba(139,92,246,.12), transparent 55%),
-                  linear-gradient(145deg, rgba(14,18,42,.88), rgba(5,7,19,.94));
-      box-shadow: 0 28px 75px rgba(0,0,0,.55), inset 0 0 45px rgba(0,245,255,.035);
-      isolation: isolate;
-    }
-    .work-stage::before, .work-stage::after {
-      content: ''; position: absolute; pointer-events: none; border-radius: 50%; filter: blur(1px);
-    }
-    .work-stage::before { width: 340px; height: 340px; top: 50%; left: 50%; transform: translate(-50%,-50%); border: 1px dashed rgba(0,245,255,.25); animation: orbitSpin 28s linear infinite; }
-    .work-stage::after { width: 240px; height: 240px; top: 50%; left: 50%; transform: translate(-50%,-50%); border: 1px dashed rgba(255,0,127,.22); animation: orbitSpin 20s linear infinite reverse; }
-    @keyframes orbitSpin { to { rotate: 360deg; } }
-    .work-node {
-      position: relative; z-index: 2; min-height: 178px; padding: 22px;
-      border: 1px solid rgba(255,255,255,.12); border-radius: 20px;
-      background: rgba(3,4,11,.78); backdrop-filter: blur(14px); overflow: hidden;
-      transform: translateY(0); animation: nodeFloat 5.5s ease-in-out infinite;
-    }
-    .work-node:nth-child(3) { animation-delay: -1.3s; }
-    .work-node:nth-child(4) { animation-delay: -2.7s; }
-    .work-node:nth-child(5) { animation-delay: -3.9s; }
-    @keyframes nodeFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
-    .work-node::before { content:''; position:absolute; inset:0 auto 0 0; width:3px; background:var(--node-accent,var(--neon-cyan)); box-shadow:0 0 18px var(--node-accent,var(--neon-cyan)); }
-    .work-node-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:18px; }
-    .work-node-icon { width:42px; height:42px; display:grid; place-items:center; border-radius:13px; color:var(--node-accent,var(--neon-cyan)); background:color-mix(in srgb, var(--node-accent,var(--neon-cyan)) 13%, transparent); border:1px solid color-mix(in srgb, var(--node-accent,var(--neon-cyan)) 35%, transparent); font-size:1.1rem; }
-    .work-live { color:var(--neon-lime); font:700 .68rem 'JetBrains Mono',monospace; letter-spacing:.08em; }
-    .work-node h3 { font-size:1.12rem; margin-bottom:5px; }
-    .work-node p { color:var(--text-muted); font-size:.82rem; }
-    .work-bars { display:flex; align-items:end; gap:6px; height:34px; margin-top:15px; }
-    .work-bars i { flex:1; height:var(--bar); border-radius:4px 4px 1px 1px; background:linear-gradient(180deg,var(--node-accent,var(--neon-cyan)),rgba(139,92,246,.25)); transform-origin:bottom; animation: barDance 1.7s ease-in-out infinite alternate; }
-    .work-bars i:nth-child(2n) { animation-delay:-.6s; } .work-bars i:nth-child(3n) { animation-delay:-1s; }
-    @keyframes barDance { from { transform:scaleY(.48); opacity:.55; } to { transform:scaleY(1); opacity:1; } }
-    .work-core {
-      position:absolute; z-index:3; width:116px; height:116px; left:50%; top:50%; transform:translate(-50%,-50%);
-      display:grid; place-items:center; text-align:center; border-radius:50%;
-      background:linear-gradient(145deg,#111a38,#070918); border:1px solid var(--neon-cyan);
-      box-shadow:0 0 0 9px rgba(0,245,255,.055),0 0 38px rgba(0,245,255,.28);
-      font:800 .78rem 'Outfit',sans-serif; letter-spacing:.08em;
-    }
-    .work-core span { display:block; color:var(--neon-cyan); font-size:1.55rem; line-height:1.2; }
-    .work-stage-caption { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-top:18px; color:var(--text-muted); font: .76rem 'JetBrains Mono',monospace; }
-    .work-stage-caption strong { color:var(--neon-cyan); font-weight:700; }
-    .work-node:hover { border-color:var(--node-accent,var(--neon-cyan)); box-shadow:0 15px 40px rgba(0,0,0,.4),0 0 25px color-mix(in srgb,var(--node-accent,var(--neon-cyan)) 18%,transparent); transform:translateY(-5px) scale(1.015); }
-    @media (max-width: 700px) {
-      .work-stage { grid-template-columns:1fr; padding:16px; }
-      .work-stage::before, .work-stage::after, .work-core { display:none; }
-      .work-node { min-height:145px; }
-      .work-stage-caption { align-items:flex-start; flex-direction:column; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.01ms !important; }
-    }
-
     @media (max-width: 1080px) {
       .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
       .hero-grid, .simulator-shell, .contact-hub { grid-template-columns: 1fr; }
@@ -1274,15 +1223,14 @@
   <!-- Floating Glass Navbar -->
   <header class="navbar" id="navbar">
     <a href="#top" class="brand-logo">
-      <div class="brand-badge">LG</div>
+      <div class="brand-badge">SS</div>
       <div class="brand-text">
-        <strong>LAUNCHGRID</strong>
+        <strong>SHEHERYAR SAJID</strong>
         <span>Growth &amp; AI Architect</span>
       </div>
     </a>
 
     <ul class="nav-links">
-      <li><a href="#work-in-motion">Work in Motion</a></li>
       <li><a href="#portfolio">Live Portfolio</a></li>
       <li><a href="#services">Capabilities</a></li>
       <li><a href="#simulator">Growth Simulator</a></li>
@@ -1347,7 +1295,7 @@
               <div class="window-dots">
                 <span></span><span></span><span></span>
               </div>
-              <span class="mono-font" style="font-size: 0.75rem; color: var(--neon-cyan);">LAUNCHGRID // LIVE_BUILDS</span>
+              <span class="mono-font" style="font-size: 0.75rem; color: var(--neon-cyan);">PORTFOLIO_ARCHIVE // LIVE_BUILDS</span>
               <span style="font-size: 0.72rem; color: var(--neon-lime); font-weight: 700;">● VERIFIED</span>
             </div>
 
@@ -1410,43 +1358,6 @@
     </div>
   </div>
 
-
-
-  <!-- LaunchGrid animated work visualisation -->
-  <section class="block work-motion" id="work-in-motion" style="padding-top:72px; padding-bottom:72px;">
-    <div class="container">
-      <div class="sec-header scroll-reveal">
-        <span class="sec-tag">// Workflows in Motion</span>
-        <h2>Ideas Connected. <span class="text-neon-gradient">Systems in Action.</span></h2>
-        <p>A visual snapshot of how LaunchGrid brings business applications, lead funnels, AI assistance and digital platforms together.</p>
-      </div>
-      <div class="work-stage scroll-reveal">
-        <article class="work-node" style="--node-accent:var(--neon-cyan);">
-          <div class="work-node-head"><div class="work-node-icon"><i class="fa-solid fa-database"></i></div><span class="work-live">● SYNC ACTIVE</span></div>
-          <h3>Cloud CRM &amp; Operations</h3><p>Role-based portals, lead routing, buyer controls and live reporting.</p>
-          <div class="work-bars"><i style="--bar:55%"></i><i style="--bar:88%"></i><i style="--bar:68%"></i><i style="--bar:100%"></i><i style="--bar:76%"></i><i style="--bar:92%"></i></div>
-        </article>
-        <article class="work-node" style="--node-accent:var(--neon-magenta);">
-          <div class="work-node-head"><div class="work-node-icon"><i class="fa-solid fa-filter-circle-dollar"></i></div><span class="work-live">● FUNNEL FLOW</span></div>
-          <h3>Lead Generation Funnels</h3><p>Landing pages, conversion paths and campaign-ready experiences.</p>
-          <div class="work-bars"><i style="--bar:95%"></i><i style="--bar:75%"></i><i style="--bar:60%"></i><i style="--bar:86%"></i><i style="--bar:100%"></i><i style="--bar:72%"></i></div>
-        </article>
-        <article class="work-node" style="--node-accent:var(--neon-lime);">
-          <div class="work-node-head"><div class="work-node-icon"><i class="fa-solid fa-headset"></i></div><span class="work-live">● ASSIST READY</span></div>
-          <h3>AI Sales Assistance</h3><p>Real-time guidance concepts and objection-support workflows.</p>
-          <div class="work-bars"><i style="--bar:62%"></i><i style="--bar:90%"></i><i style="--bar:78%"></i><i style="--bar:100%"></i><i style="--bar:66%"></i><i style="--bar:84%"></i></div>
-        </article>
-        <article class="work-node" style="--node-accent:var(--neon-amber);">
-          <div class="work-node-head"><div class="work-node-icon"><i class="fa-solid fa-globe"></i></div><span class="work-live">● DEPLOY READY</span></div>
-          <h3>Websites &amp; Platforms</h3><p>Corporate presence, booking experiences and custom web interfaces.</p>
-          <div class="work-bars"><i style="--bar:80%"></i><i style="--bar:65%"></i><i style="--bar:100%"></i><i style="--bar:75%"></i><i style="--bar:91%"></i><i style="--bar:58%"></i></div>
-        </article>
-        <div class="work-core"><div><span><i class="fa-solid fa-bolt"></i></span>LAUNCH<br>GRID</div></div>
-      </div>
-      <div class="work-stage-caption scroll-reveal"><span><strong>ONE CONNECTED WORKFLOW</strong> · FROM FIRST CLICK TO BUSINESS OPERATIONS</span><span>DESIGN → BUILD → AUTOMATE → GROW</span></div>
-    </div>
-  </section>
-
   <!-- =========================================================
        SHOWCASE SECTION: REAL HTML PROJECTS & PORTFOLIO BUILDS
   ========================================================= -->
@@ -1460,7 +1371,7 @@
 
       <!-- Category Filters -->
       <div class="filter-bar scroll-reveal" id="portfolioFilters">
-        <button type="button" class="filter-btn active" data-filter="all">All Builds (9)</button>
+        <button type="button" class="filter-btn active" data-filter="all">All Builds (10)</button>
         <button type="button" class="filter-btn" data-filter="apps">Custom Apps &amp; CRM</button>
         <button type="button" class="filter-btn" data-filter="funnels">Lead Gen &amp; Meta Funnels</button>
         <button type="button" class="filter-btn" data-filter="ai">AI Solutions</button>
@@ -1472,20 +1383,20 @@
 
         <!-- Project 1: Hotline BPO Cloud Lead CRM -->
         <article class="project-card scroll-reveal" data-category="apps" data-project="crm">
-          <div class="browser-preview" style="background: linear-gradient(135deg, rgba(0,245,255,0.28), rgba(59,130,246,0.25));">
+          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80');">
+            <img class="preview-shot" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
               <span class="b-badge" style="color: var(--neon-cyan);">SaaS / Cloud CRM</span>
             </div>
             <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 65%; background: var(--neon-cyan);"></div>
-              <div class="mock-bar" style="width: 42%;"></div>
+              <div class="mock-bar" style="width: 70%; background: var(--neon-cyan);"></div>
+              <div class="mock-bar" style="width: 48%;"></div>
               <div class="mock-stats">
-                <div class="mock-stat">3 Roles</div>
-                <div class="mock-stat">Live Sync</div>
-                <div class="mock-stat">PKR Payroll</div>
+                <div class="mock-stat">Admin / Agent / Buyer</div><div class="mock-stat">Dup Lock</div><div class="mock-stat">PKR Payroll</div>
               </div>
             </div>
+            <div class="live-thumb-strip"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=400&q=70" alt="" loading="lazy"></div>
           </div>
           <div class="project-body">
             <span class="project-cat">Custom Enterprise Web App</span>
@@ -1507,20 +1418,20 @@
 
         <!-- Project 2: Real-Time AI Sales Rebuttal Chrome Extension -->
         <article class="project-card scroll-reveal" data-category="ai" data-project="aicopilot">
-          <div class="browser-preview" style="background: linear-gradient(135deg, rgba(57,255,20,0.25), rgba(0,245,255,0.22));">
+          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80');">
+            <img class="preview-shot" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-lime);">AI Audio Copilot</span>
+              <span class="b-badge" style="color: var(--neon-magenta);">AI / Chrome Extension</span>
             </div>
             <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 75%; background: var(--neon-lime);"></div>
-              <div class="mock-bar" style="width: 55%;"></div>
+              <div class="mock-bar" style="width: 70%; background: var(--neon-magenta);"></div>
+              <div class="mock-bar" style="width: 48%;"></div>
               <div class="mock-stats">
-                <div class="mock-stat">Live Audio</div>
-                <div class="mock-stat">AI Rebuttals</div>
-                <div class="mock-stat">Serverless</div>
+                <div class="mock-stat">Live Audio</div><div class="mock-stat"><1s Rebuttal</div><div class="mock-stat">Serverless</div>
               </div>
             </div>
+            
           </div>
           <div class="project-body">
             <span class="project-cat" style="color: var(--neon-lime);">AI-Based Solution</span>
@@ -1542,20 +1453,20 @@
 
         <!-- Project 3: US Auto Insurance Rate Comparison Funnel -->
         <article class="project-card scroll-reveal" data-category="funnels" data-project="auto">
-          <div class="browser-preview" style="background: linear-gradient(135deg, rgba(255,0,127,0.28), rgba(255,190,11,0.22));">
+          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80');">
+            <img class="preview-shot" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-magenta);">US Pay-Per-Call Funnel</span>
+              <span class="b-badge" style="color: var(--neon-lime);">Meta Ads Funnel</span>
             </div>
             <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: var(--neon-magenta);"></div>
+              <div class="mock-bar" style="width: 70%; background: var(--neon-lime);"></div>
               <div class="mock-bar" style="width: 48%;"></div>
               <div class="mock-stats">
-                <div class="mock-stat">ZIP Lookup</div>
-                <div class="mock-stat">Ringba Tag</div>
-                <div class="mock-stat">4 Carriers</div>
+                <div class="mock-stat">Ringba DNI</div><div class="mock-stat">ZIP Qualifier</div><div class="mock-stat">TCPA Ready</div>
               </div>
             </div>
+            
           </div>
           <div class="project-body">
             <span class="project-cat" style="color: var(--neon-magenta);">High-Converting Landing Page</span>
@@ -1577,20 +1488,20 @@
 
         <!-- Project 4: Homeowners & Roofing/HVAC Lead Gen Funnels -->
         <article class="project-card scroll-reveal" data-category="funnels" data-project="home">
-          <div class="browser-preview" style="background: linear-gradient(135deg, rgba(139,92,246,0.3), rgba(255,0,127,0.22));">
+          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80');">
+            <img class="preview-shot" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: #c4b5fd;">Meta Ads + Inbound Funnel</span>
+              <span class="b-badge" style="color: var(--neon-amber);">Homeowners Funnel</span>
             </div>
             <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 60%; background: #a78bfa;"></div>
-              <div class="mock-bar" style="width: 50%;"></div>
+              <div class="mock-bar" style="width: 70%; background: var(--neon-amber);"></div>
+              <div class="mock-bar" style="width: 48%;"></div>
               <div class="mock-stats">
-                <div class="mock-stat">Homeowners</div>
-                <div class="mock-stat">Roofing/HVAC</div>
-                <div class="mock-stat">MVA Leads</div>
+                <div class="mock-stat">Roof Age Tags</div><div class="mock-stat">Bundle Upsell</div><div class="mock-stat">Click-to-Call</div>
               </div>
             </div>
+            
           </div>
           <div class="project-body">
             <span class="project-cat" style="color: #a78bfa;">Meta Ads &amp; Lead Capture</span>
@@ -1612,20 +1523,20 @@
 
         <!-- Project 5: Voxscale Agency Website -->
         <article class="project-card scroll-reveal" data-category="websites" data-project="voxscale">
-          <div class="browser-preview" style="background: linear-gradient(135deg, rgba(0,245,255,0.25), rgba(139,92,246,0.28));">
+          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80');">
+            <img class="preview-shot" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-cyan);">Digital Agency Brand</span>
+              <span class="b-badge" style="color: #60a5fa;">Agency Site</span>
             </div>
             <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 68%; background: var(--neon-cyan);"></div>
-              <div class="mock-bar" style="width: 44%;"></div>
+              <div class="mock-bar" style="width: 70%; background: #60a5fa;"></div>
+              <div class="mock-bar" style="width: 48%;"></div>
               <div class="mock-stats">
-                <div class="mock-stat">US Market</div>
-                <div class="mock-stat">Paid Ads</div>
-                <div class="mock-stat">B2B Growth</div>
+                <div class="mock-stat">US Lead Gen</div><div class="mock-stat">Call Floor</div><div class="mock-stat">Brand UI</div>
               </div>
             </div>
+            
           </div>
           <div class="project-body">
             <span class="project-cat">Corporate Agency Website</span>
@@ -1647,20 +1558,20 @@
 
         <!-- Project 6: Hotline Telecom Corporate Portal -->
         <article class="project-card scroll-reveal" data-category="websites" data-project="telecom">
-          <div class="browser-preview" style="background: linear-gradient(135deg, rgba(59,130,246,0.28), rgba(0,245,255,0.22));">
+          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80');">
+            <img class="preview-shot" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: #60a5fa;">BPO &amp; Telecom Enterprise</span>
+              <span class="b-badge" style="color: var(--neon-cyan);">Telecom Platform</span>
             </div>
             <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 72%; background: #60a5fa;"></div>
-              <div class="mock-bar" style="width: 46%;"></div>
+              <div class="mock-bar" style="width: 70%; background: var(--neon-cyan);"></div>
+              <div class="mock-bar" style="width: 48%;"></div>
               <div class="mock-stats">
-                <div class="mock-stat">10+ Yrs Ops</div>
-                <div class="mock-stat">Outbound/In</div>
-                <div class="mock-stat">Enterprise</div>
+                <div class="mock-stat">DID Search</div><div class="mock-stat">SIP Rates</div><div class="mock-stat">Live Status</div>
               </div>
             </div>
+            
           </div>
           <div class="project-body">
             <span class="project-cat" style="color: #60a5fa;">Corporate BPO Website</span>
@@ -1682,20 +1593,20 @@
 
         <!-- Project 7: Al-Makkah Property Advisors -->
         <article class="project-card scroll-reveal" data-category="websites" data-project="realestate">
-          <div class="browser-preview" style="background: linear-gradient(135deg, rgba(255,190,11,0.26), rgba(255,0,127,0.2));">
+          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80');">
+            <img class="preview-shot" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-amber);">Real Estate Portal</span>
+              <span class="b-badge" style="color: var(--neon-amber);">Real Estate Brand</span>
             </div>
             <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 64%; background: var(--neon-amber);"></div>
+              <div class="mock-bar" style="width: 70%; background: var(--neon-amber);"></div>
               <div class="mock-bar" style="width: 48%;"></div>
               <div class="mock-stats">
-                <div class="mock-stat">40+ Yrs Legacy</div>
-                <div class="mock-stat">Plots &amp; Homes</div>
-                <div class="mock-stat">Direct Inquiry</div>
+                <div class="mock-stat">Listings</div><div class="mock-stat">Areas</div><div class="mock-stat">Valuation</div>
               </div>
             </div>
+            
           </div>
           <div class="project-body">
             <span class="project-cat" style="color: var(--neon-amber);">Real Estate Brokerage Website</span>
@@ -1717,20 +1628,20 @@
 
         <!-- Project 8: Areeha Tufail Academic Writing Portfolio -->
         <article class="project-card scroll-reveal" data-category="websites" data-project="academic">
-          <div class="browser-preview" style="background: linear-gradient(135deg, rgba(255,0,127,0.25), rgba(139,92,246,0.28));">
+          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1456513088600-7fd6532c1a58?auto=format&fit=crop&w=900&q=80');">
+            <img class="preview-shot" src="https://images.unsplash.com/photo-1456513088600-7fd6532c1a58?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-magenta);">UK &amp; US Client Portfolio</span>
+              <span class="b-badge" style="color: var(--neon-purple);">Academic Brand</span>
             </div>
             <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 66%; background: var(--neon-magenta);"></div>
-              <div class="mock-bar" style="width: 52%;"></div>
+              <div class="mock-bar" style="width: 70%; background: var(--neon-purple);"></div>
+              <div class="mock-bar" style="width: 48%;"></div>
               <div class="mock-stats">
-                <div class="mock-stat">5+ Yrs Exp</div>
-                <div class="mock-stat">Dissertations</div>
-                <div class="mock-stat">Direct Quote</div>
+                <div class="mock-stat">Quote Form</div><div class="mock-stat">UK / US</div><div class="mock-stat">Plagiarism-Free</div>
               </div>
             </div>
+            
           </div>
           <div class="project-body">
             <span class="project-cat" style="color: var(--neon-magenta);">Personal Brand Portfolio</span>
@@ -1752,20 +1663,20 @@
 
         <!-- Project 9: Luxury Desert Safari Booking & Currency App -->
         <article class="project-card scroll-reveal" data-category="apps" data-project="safari">
-          <div class="browser-preview" style="background: linear-gradient(135deg, rgba(255,190,11,0.28), rgba(0,245,255,0.22));">
+          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1565081188891-72179dbf09c7?auto=format&fit=crop&w=900&q=80');">
+            <img class="preview-shot" src="https://images.unsplash.com/photo-1565081188891-72179dbf09c7?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
             <div class="browser-top">
               <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-amber);">Booking &amp; FX Engine</span>
+              <span class="b-badge" style="color: var(--neon-amber);">Booking + FX App</span>
             </div>
             <div class="browser-ui-mock">
               <div class="mock-bar" style="width: 70%; background: var(--neon-amber);"></div>
-              <div class="mock-bar" style="width: 45%;"></div>
+              <div class="mock-bar" style="width: 48%;"></div>
               <div class="mock-stats">
-                <div class="mock-stat">Live Booking</div>
-                <div class="mock-stat">Multi-Currency</div>
-                <div class="mock-stat">VIP Packages</div>
+                <div class="mock-stat">AED ↔ USD</div><div class="mock-stat">Trip Calc</div><div class="mock-stat">Admin PIN</div>
               </div>
             </div>
+            <div class="live-thumb-strip"><img src="https://images.unsplash.com/photo-1580051859262-017717989ae8?auto=format&fit=crop&w=400&q=70" alt="" loading="lazy"></div>
           </div>
           <div class="project-body">
             <span class="project-cat" style="color: var(--neon-amber);">Custom Booking Web App</span>
@@ -1779,6 +1690,42 @@
             </div>
             <div class="project-actions">
               <button type="button" class="btn-preview open-modal-btn" data-project="safari">
+                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
+              </button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- Project: Saadi Motors Live Auction & Showroom -->
+        <article class="project-card scroll-reveal" data-category="apps" data-project="saadi">
+          <div class="browser-preview" style="background-image: url('https://saadimotors.pk/img/site/shop-2.jpg');">
+            <img class="preview-shot" src="https://saadimotors.pk/img/site/shop-2.jpg" alt="" loading="lazy">
+            <div class="browser-top">
+              <div class="b-dots"><i></i><i></i><i></i></div>
+              <span class="b-badge" style="color: var(--neon-cyan);">Auction + Showroom</span>
+            </div>
+            <div class="browser-ui-mock">
+              <div class="mock-bar" style="width: 70%; background: var(--neon-cyan);"></div>
+              <div class="mock-bar" style="width: 48%;"></div>
+              <div class="mock-stats">
+                <div class="mock-stat">Live Bids</div><div class="mock-stat">Admin Login</div><div class="mock-stat">WhatsApp Deal</div>
+              </div>
+            </div>
+            <div class="live-thumb-strip"><img src="https://saadimotors.pk/storage/cars/119/5cac0d38-78c7-474b-8acd-7c88c17298d5-m.webp" alt="" loading="lazy"><img src="https://saadimotors.pk/storage/cars/118/8dbf46c5-9d13-4ea2-8237-ae08a9dd1783-m.webp" alt="" loading="lazy"><img src="https://saadimotors.pk/storage/cars/113/8c9886ab-4023-4e42-88f9-851eec504a9d-m.webp" alt="" loading="lazy"></div>
+          </div>
+          <div class="project-body">
+            <span class="project-cat">Dealer Platform · Attock</span>
+            <h3>Saadi Motors — Live Bidding Showroom</h3>
+            <p>Modern glassmorphic used-car showroom with live auction demo: place bids, countdown timers, masked bid history, admin dashboard for bids &amp; bidders, and WhatsApp-facilitated handover — no vehicle payment on-platform.</p>
+            <div class="project-stack">
+              <span>Live Auction UI</span>
+              <span>Admin Bid Console</span>
+              <span>Firebase-ready</span>
+              <span>WhatsApp CTA</span>
+            </div>
+            <div class="project-actions">
+              <button type="button" class="btn-preview open-modal-btn" data-project="saadi">
                 <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
               </button>
             </div>
@@ -2023,9 +1970,9 @@
   <footer>
     <div class="container footer-inner">
       <div class="brand-logo">
-        <div class="brand-badge">LG</div>
+        <div class="brand-badge">SS</div>
         <div class="brand-text">
-          <strong>LAUNCHGRID</strong>
+          <strong>SHEHERYAR SAJID</strong>
           <span>Web Dev • Meta Ads • Custom Apps • AI</span>
         </div>
       </div>
@@ -2040,7 +1987,7 @@
       </div>
 
       <div style="font-size: 0.85rem; color: var(--text-muted);">
-        &copy; 2026 LaunchGrid. Crafted for High-Growth Businesses.
+        &copy; 2026 Sheheryar Sajid. Crafted for High-Growth Businesses.
       </div>
     </div>
   </footer>
@@ -2080,6 +2027,22 @@
        1. PORTFOLIO CASE STUDY INSPECTOR DATA & FILTERING
     ========================================================= */
     const projectDetailsData = {
+      saadi: {
+        tag: "// DEALER AUCTION + SHOWROOM · ATTOCK",
+        title: "Saadi Motors — Live Bidding Showroom",
+        desc: "Full dealer experience for Saadi Motors on Kamra Road, Attock: glassmorphic inventory, live auction cards with high-bid and countdown, bid modal with quick-add amounts, masked bid history, and an admin login to review every bid, bidder, and car status.",
+        kpis: [
+          { label: "Core Loop", value: "Bid → Admin → WhatsApp" },
+          { label: "Demo Auth", value: "Admin Panel" },
+          { label: "Payments", value: "Off-platform" }
+        ],
+        features: `
+          <div><strong style="color: var(--neon-cyan);">✓ Live Auction Grid:</strong> Eight real showroom cars with starting bids, current high, countdown, and Place Bid CTAs.</div>
+          <div><strong style="color: var(--neon-magenta);">✓ Bid Modal + History:</strong> Name, WhatsApp, amount validation, +10k/+20k/+30k/+50k quick adds, and recent bids table with masked names.</div>
+          <div><strong style="color: var(--neon-amber);">✓ Admin Console:</strong> Login (demo credentials), stats, bids feed, unique bidders, per-car high bid — clear local demo data anytime.</div>
+          <div><strong style="color: var(--neon-lime);">✓ Sale Philosophy:</strong> Platform never holds vehicle funds; showroom closes the deal on WhatsApp after the auction ends.</div>
+        `
+      },
       crm: {
         tag: "// SAAS & ENTERPRISE CLOUD CRM",
         title: "Hotline BPO & Insurance Leads Cloud CRM",
@@ -2571,9 +2534,7 @@ ${name}`);
       });
     });
 
-    if (window.gsap && window.ScrollTrigger) {
-      gsap.registerPlugin(ScrollTrigger);
-    }
+    gsap.registerPlugin(ScrollTrigger);
 
     window.addEventListener('scroll', () => {
       const sTop = window.scrollY;
@@ -2583,7 +2544,6 @@ ${name}`);
       document.getElementById('navbar').classList.toggle('scrolled', sTop > 40);
     });
 
-    if (window.gsap && window.ScrollTrigger) {
     gsap.from('.hero-reveal', {
       y: 40,
       opacity: 0,
@@ -2605,9 +2565,6 @@ ${name}`);
         }
       });
     });
-    } else {
-      document.querySelectorAll('.hero-reveal, .scroll-reveal').forEach(el => { el.style.opacity = '1'; el.style.transform = 'none'; });
-    }
   </script>
 </body>
 </html>
