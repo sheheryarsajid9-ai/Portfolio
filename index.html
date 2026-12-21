@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LaunchGrid | Full-Stack Web, Meta Ads, Custom Apps & AI Solutions</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzBmMTcyYSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzI1NjNlYiIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjEwIiBmaWxsPSJ1cmwoI2cpIi8+PHJlY3QgeD0iOSIgeT0iMTEiIHdpZHRoPSI5IiBoZWlnaHQ9IjkiIHJ4PSIyLjUiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii41NSIvPjxyZWN0IHg9IjkiIHk9IjIyIiB3aWR0aD0iOSIgaGVpZ2h0PSI5IiByeD0iMi41IiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iMjAiIHk9IjIyIiB3aWR0aD0iOSIgaGVpZ2h0PSI5IiByeD0iMi41IiBmaWxsPSIjZmZmIiBvcGFjaXR5PSIuOCIvPjxwYXRoIGQ9Ik0yMC41IDE5LjUgMjUgMTUiIHN0cm9rZT0iIzZlZTdiNyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cmVjdCB4PSIyNCIgeT0iNyIgd2lkdGg9IjkiIGhlaWdodD0iOSIgcng9IjIuNSIgZmlsbD0iIzM0ZDM5OSIvPjwvc3ZnPg==" />
   <meta name="description" content="LaunchGrid — Portfolio & Live Case Studies: Custom CRMs, AI Sales Assistants, High-Converting Landing Pages, Meta Ads Funnels, and Corporate Platforms." />
 
   <!-- Google Fonts -->
@@ -20,20 +21,25 @@
 
   <style>
     :root {
-      --bg-void: #03040b;
-      --bg-deep: #070918;
-      --bg-surface: rgba(14, 18, 42, 0.72);
-      --border-glass: rgba(255, 255, 255, 0.12);
-      --neon-cyan: #00f5ff;
-      --neon-magenta: #ff007f;
-      --neon-purple: #8b5cf6;
-      --neon-lime: #39ff14;
-      --neon-amber: #ffbe0b;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --radius-xl: 28px;
-      --radius-lg: 20px;
-      --radius-md: 14px;
+      --bg-void: #f8fafc;
+      --bg-deep: #f1f5f9;
+      --bg-surface: #ffffff;
+      --border-glass: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --neon-cyan: #2563eb;       /* Primary Royal Blue */
+      --neon-magenta: #0f172a;    /* Executive Deep Slate */
+      --neon-purple: #4f46e5;     /* Refined Indigo */
+      --neon-lime: #059669;       /* Clean Emerald */
+      --neon-amber: #d97706;      /* Muted Amber */
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-subtle: #64748b;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 45px -12px rgba(15, 23, 42, 0.12);
+      --radius-xl: 20px;
+      --radius-lg: 16px;
+      --radius-md: 12px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -49,31 +55,34 @@
 
     h1, h2, h3, h4, .display-font {
       font-family: 'Outfit', sans-serif;
-      letter-spacing: -0.03em;
+      letter-spacing: -0.025em;
+      color: var(--text-main);
     }
 
     .mono-font { font-family: 'JetBrains Mono', monospace; }
 
-    /* Custom Neon Scrollbar */
+    /* Clean Subtle Scrollbar */
     ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: var(--bg-void); }
+    ::-webkit-scrollbar-track { background: var(--bg-deep); }
     ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, var(--neon-cyan), var(--neon-magenta), var(--neon-purple));
+      background: #cbd5e1;
       border-radius: 99px;
     }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
 
-    /* Top Scroll Progress Neon Beam */
+    /* Top Scroll Progress Beam */
     #scroll-beam {
       position: fixed;
       top: 0; left: 0;
       height: 3px;
       width: 0%;
-      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple), var(--neon-magenta), var(--neon-lime));
+      background: linear-gradient(90deg, #2563eb, #4f46e5, #0f172a);
       z-index: 9999;
-      box-shadow: 0 0 14px var(--neon-cyan), 0 0 24px var(--neon-magenta);
     }
 
-    /* Interactive Particle Constellation Canvas */
+    /* Subtle Particle Constellation Canvas */
     #neon-canvas {
       position: fixed;
       inset: 0;
@@ -81,51 +90,53 @@
       height: 100vh;
       z-index: 0;
       pointer-events: none;
+      opacity: 0.45;
     }
 
-    /* Cursor Glow Follower */
+    /* Subtle Ambient Cursor Glow */
     #cursor-glow {
       position: fixed;
-      width: 480px;
-      height: 480px;
+      width: 420px;
+      height: 420px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(0, 245, 255, 0.13) 0%, rgba(255, 0, 127, 0.08) 40%, transparent 70%);
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.06) 0%, rgba(79, 70, 229, 0.03) 40%, transparent 70%);
       pointer-events: none;
       transform: translate(-50%, -50%);
       z-index: 1;
       transition: opacity 0.3s ease;
     }
 
-    /* Floating Ambient Neon Orbs */
+    /* Soft Professional Background Accents */
     .neon-orb {
       position: fixed;
       border-radius: 50%;
-      filter: blur(120px);
+      filter: blur(110px);
       z-index: 0;
       pointer-events: none;
-      animation: orbFloat 16s ease-in-out infinite alternate;
+      opacity: 0.55;
+      animation: orbFloat 22s ease-in-out infinite alternate;
     }
     .orb-cyan {
       width: 520px; height: 520px;
-      background: radial-gradient(circle, rgba(0, 245, 255, 0.22), transparent 70%);
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.09), transparent 70%);
       top: -12%; left: -8%;
     }
     .orb-magenta {
       width: 560px; height: 560px;
-      background: radial-gradient(circle, rgba(255, 0, 127, 0.2), transparent 70%);
+      background: radial-gradient(circle, rgba(79, 70, 229, 0.07), transparent 70%);
       bottom: 5%; right: -10%;
       animation-delay: -6s;
     }
     .orb-purple {
       width: 440px; height: 440px;
-      background: radial-gradient(circle, rgba(139, 92, 246, 0.22), transparent 70%);
+      background: radial-gradient(circle, rgba(14, 165, 233, 0.06), transparent 70%);
       top: 42%; left: 38%;
       animation-delay: -11s;
     }
     @keyframes orbFloat {
       0% { transform: translate(0, 0) scale(1); }
-      50% { transform: translate(45px, -35px) scale(1.14); }
-      100% { transform: translate(-35px, 45px) scale(0.92); }
+      50% { transform: translate(35px, -25px) scale(1.06); }
+      100% { transform: translate(-25px, 35px) scale(0.95); }
     }
 
     .container {
@@ -137,18 +148,12 @@
     }
 
     .text-neon-gradient {
-      background: linear-gradient(135deg, #ffffff 0%, var(--neon-cyan) 42%, var(--neon-magenta) 82%, var(--neon-amber) 100%);
-      background-size: 200% auto;
+      background: linear-gradient(135deg, #2563eb 0%, #4f46e5 55%, #0f172a 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      animation: gradientFlow 6s linear infinite;
-    }
-    @keyframes gradientFlow {
-      0% { background-position: 0% center; }
-      100% { background-position: 200% center; }
     }
 
-    /* Magnetic Neon Buttons */
+    /* Clean Executive Buttons */
     .btn-neon {
       position: relative;
       overflow: hidden;
@@ -156,106 +161,108 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      padding: 14px 28px;
-      border-radius: 999px;
+      padding: 13px 26px;
+      border-radius: 10px;
       font-family: 'Outfit', sans-serif;
-      font-weight: 700;
-      font-size: 0.96rem;
-      letter-spacing: 0.01em;
+      font-weight: 600;
+      font-size: 0.95rem;
+      letter-spacing: 0.005em;
       text-decoration: none;
       border: none;
       cursor: pointer;
-      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
       user-select: none;
     }
-    .btn-neon:hover { transform: translateY(-3px) scale(1.02); }
-    .btn-neon:active { transform: scale(0.97); }
+    .btn-neon:hover { transform: translateY(-2px); }
+    .btn-neon:active { transform: scale(0.98); }
 
     .btn-primary-neon {
-      background: linear-gradient(135deg, var(--neon-cyan) 0%, #3b82f6 50%, var(--neon-magenta) 100%);
-      color: #03040b;
-      box-shadow: 0 0 25px rgba(0, 245, 255, 0.4), 0 0 45px rgba(255, 0, 127, 0.25);
+      background: #2563eb;
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.28);
     }
     .btn-primary-neon:hover {
-      box-shadow: 0 0 35px rgba(0, 245, 255, 0.7), 0 0 60px rgba(255, 0, 127, 0.45);
+      background: #1d4ed8;
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
     }
 
     .btn-glass-neon {
-      background: rgba(255, 255, 255, 0.05);
-      color: #fff;
-      border: 1px solid rgba(0, 245, 255, 0.35);
-      backdrop-filter: blur(14px);
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-sm);
     }
     .btn-glass-neon:hover {
-      background: rgba(0, 245, 255, 0.12);
-      border-color: var(--neon-cyan);
-      box-shadow: 0 0 24px rgba(0, 245, 255, 0.3);
+      background: #f1f5f9;
+      border-color: #94a3b8;
+      color: #0f172a;
     }
 
     .btn-whatsapp-neon {
-      background: linear-gradient(135deg, #25d366 0%, #10b981 100%);
-      color: #03040b;
-      box-shadow: 0 0 24px rgba(37, 211, 102, 0.38);
+      background: #16a34a;
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(22, 163, 74, 0.25);
     }
     .btn-whatsapp-neon:hover {
-      box-shadow: 0 0 38px rgba(37, 211, 102, 0.65);
+      background: #15803d;
+      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.35);
     }
 
     .click-ripple {
       position: absolute;
       border-radius: 50%;
       transform: scale(0);
-      animation: rippleOut 0.7s cubic-bezier(0.16, 1, 0.3, 1);
-      background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(0,245,255,0.3) 60%, transparent 100%);
+      animation: rippleOut 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      background: radial-gradient(circle, rgba(255,255,255,0.5) 0%, transparent 70%);
       pointer-events: none;
     }
     @keyframes rippleOut { to { transform: scale(4); opacity: 0; } }
 
-    /* Floating Glassmorphic Navbar */
+    /* Clean Floating Navbar */
     header.navbar {
       position: fixed;
-      top: 18px;
+      top: 16px;
       left: 50%;
       transform: translateX(-50%);
       width: calc(100% - 32px);
       max-width: 1280px;
       z-index: 1000;
-      background: rgba(7, 9, 24, 0.72);
-      backdrop-filter: blur(22px);
-      -webkit-backdrop-filter: blur(22px);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--border-glass);
+      border-radius: 14px;
       padding: 12px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      transition: all 0.35s ease;
-      box-shadow: 0 15px 45px rgba(0, 0, 0, 0.55);
+      transition: all 0.3s ease;
+      box-shadow: var(--shadow-md);
     }
     header.navbar.scrolled {
       top: 10px;
-      background: rgba(3, 4, 11, 0.92);
-      border-color: rgba(0, 245, 255, 0.35);
-      box-shadow: 0 15px 45px rgba(0, 0, 0, 0.75), 0 0 20px rgba(0, 245, 255, 0.15);
+      background: rgba(255, 255, 255, 0.96);
+      border-color: var(--border-strong);
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
     }
     .brand-logo {
       display: flex;
       align-items: center;
       gap: 12px;
       text-decoration: none;
-      color: #fff;
+      color: var(--text-main);
     }
     .brand-badge {
       width: 40px; height: 40px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, var(--neon-cyan), var(--neon-magenta));
+      border-radius: 10px;
+      background: linear-gradient(135deg, #0f172a, #2563eb);
       display: grid;
       place-items: center;
       font-family: 'Outfit', sans-serif;
-      font-weight: 900;
-      font-size: 1.05rem;
-      color: #03040b;
-      box-shadow: 0 0 18px rgba(0, 245, 255, 0.5);
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: #ffffff;
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
     }
     .brand-text strong {
       display: block;
@@ -263,50 +270,192 @@
       font-size: 1.08rem;
       font-weight: 800;
       letter-spacing: -0.02em;
+      color: #0f172a;
     }
     .brand-text span {
       display: block;
-      font-size: 0.7rem;
-      color: var(--neon-cyan);
+      font-size: 0.68rem;
+      color: #2563eb;
       text-transform: uppercase;
-      letter-spacing: 0.14em;
+      letter-spacing: 0.12em;
       font-weight: 700;
     }
-    .nav-links {
+
+    /* Multi-Page Tab Navigation & Transitions */
+    .nav-tabs {
       display: flex;
       align-items: center;
-      gap: 26px;
+      gap: 6px;
       list-style: none;
+      background: #f1f5f9;
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border-glass);
     }
-    .nav-links a {
+    .nav-tab-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
       color: var(--text-muted);
-      text-decoration: none;
-      font-size: 0.92rem;
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.88rem;
       font-weight: 600;
-      position: relative;
-      padding: 6px 0;
-      transition: color 0.25s ease;
+      padding: 8px 14px;
+      border-radius: 9px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
     }
-    .nav-links a::after {
+    .nav-tab-btn:hover {
+      color: #0f172a;
+      background: rgba(255, 255, 255, 0.7);
+    }
+    .nav-tab-btn.active {
+      background: #ffffff;
+      color: #2563eb;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+    }
+
+    .tab-page {
+      display: none;
+      opacity: 0;
+      transform: translateY(14px);
+      min-height: calc(100vh - 180px);
+    }
+    .tab-page.active {
+      display: block;
+      animation: pageFadeIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes pageFadeIn {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Page Header Banner for Sub-Pages */
+    .page-hero-strip {
+      padding: 124px 0 36px;
+      position: relative;
+      z-index: 3;
+    }
+    .page-hero-card {
+      background: linear-gradient(135deg, #ffffff 0%, #eff6ff 100%);
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-xl);
+      padding: 32px 36px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .page-breadcrumb {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #2563eb;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+
+    /* Eye-Catching Home Page Extras */
+    .home-showcase-band {
+      position: relative;
+      z-index: 3;
+      padding: 56px 0 84px;
+    }
+    .spotlight-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 28px;
+    }
+    .spotlight-tile {
+      background: #ffffff;
+      border: 1px solid var(--border-glass);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .spotlight-tile::after {
       content: '';
       position: absolute;
-      bottom: 0; left: 0;
-      width: 0%;
-      height: 2px;
-      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-magenta));
-      transition: width 0.3s ease;
-      box-shadow: 0 0 8px var(--neon-cyan);
+      inset: auto 0 0 0;
+      height: 3px;
+      background: linear-gradient(90deg, #2563eb, #4f46e5);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.28s ease;
     }
-    .nav-links a:hover { color: #fff; }
-    .nav-links a:hover::after { width: 100%; }
+    .spotlight-tile:hover {
+      transform: translateY(-5px);
+      border-color: #93c5fd;
+      box-shadow: var(--shadow-lg);
+    }
+    .spotlight-tile:hover::after {
+      transform: scaleX(1);
+    }
+    .spotlight-num {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.1;
+    }
+    .spotlight-label {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #2563eb;
+      margin-top: 6px;
+    }
+    .spotlight-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+    .orbit-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #0f172a;
+      color: #f8fafc;
+      font-size: 0.72rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .orbit-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #38bdf8;
+      animation: pulseOrbit 1.8s infinite;
+    }
+    @keyframes pulseOrbit {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.5; }
+    }
 
     /* Hero Section */
     .hero {
       position: relative;
-      min-height: 100vh;
+      min-height: 86vh;
       display: flex;
       align-items: center;
-      padding: 140px 0 80px;
+      padding: 136px 0 64px;
       overflow: hidden;
     }
     .hero-grid {
@@ -319,35 +468,35 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 8px 18px;
+      padding: 7px 16px;
       border-radius: 999px;
-      background: rgba(0, 245, 255, 0.08);
-      border: 1px solid rgba(0, 245, 255, 0.35);
-      color: var(--neon-cyan);
-      font-size: 0.8rem;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1d4ed8;
+      font-size: 0.78rem;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       margin-bottom: 22px;
-      box-shadow: 0 0 20px rgba(0, 245, 255, 0.15);
     }
     .pulse-beacon {
-      width: 9px; height: 9px;
+      width: 8px; height: 8px;
       border-radius: 50%;
-      background: var(--neon-lime);
-      box-shadow: 0 0 12px var(--neon-lime);
-      animation: beaconPulse 1.6s infinite;
+      background: #10b981;
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+      animation: beaconPulse 2s infinite;
     }
     @keyframes beaconPulse {
-      0%, 100% { transform: scale(1); opacity: 1; }
-      50% { transform: scale(1.7); opacity: 0.35; }
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.55; transform: scale(1.25); }
     }
 
     .hero h1 {
-      font-size: clamp(2.7rem, 5.4vw, 4.6rem);
-      font-weight: 900;
-      line-height: 1.05;
+      font-size: clamp(2.65rem, 5.2vw, 4.4rem);
+      font-weight: 800;
+      line-height: 1.08;
       margin-bottom: 20px;
+      color: #0f172a;
     }
 
     .typewriter-bar {
@@ -355,16 +504,17 @@
       align-items: center;
       gap: 10px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: clamp(0.95rem, 1.5vw, 1.18rem);
-      color: var(--neon-cyan);
+      font-size: clamp(0.92rem, 1.4vw, 1.1rem);
+      color: #2563eb;
       margin-bottom: 22px;
-      min-height: 32px;
+      min-height: 30px;
+      font-weight: 500;
     }
     .typewriter-cursor {
       display: inline-block;
-      width: 3px;
-      height: 1.2em;
-      background: var(--neon-magenta);
+      width: 2.5px;
+      height: 1.15em;
+      background: #2563eb;
       animation: blinkCursor 0.85s infinite;
     }
     @keyframes blinkCursor {
@@ -374,10 +524,11 @@
 
     .hero-desc {
       color: var(--text-muted);
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       max-width: 580px;
       margin-bottom: 32px;
     }
+    .hero-desc strong { color: #0f172a; }
 
     .hero-cta-group {
       display: flex;
@@ -389,50 +540,41 @@
     .hero-contact-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 14px;
+      gap: 12px;
     }
     .contact-chip {
       display: inline-flex;
       align-items: center;
       gap: 10px;
       padding: 10px 16px;
-      border-radius: var(--radius-md);
-      background: rgba(14, 18, 42, 0.8);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      color: #e2e8f0;
+      border-radius: 10px;
+      background: #ffffff;
+      border: 1px solid var(--border-glass);
+      color: #1e293b;
       text-decoration: none;
       font-size: 0.88rem;
       font-weight: 600;
-      transition: all 0.25s ease;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
     }
     .contact-chip:hover {
-      border-color: var(--neon-cyan);
-      background: rgba(0, 245, 255, 0.1);
+      border-color: #2563eb;
+      background: #eff6ff;
       transform: translateY(-2px);
-      box-shadow: 0 8px 25px rgba(0, 245, 255, 0.2);
     }
-    .contact-chip i { color: var(--neon-cyan); }
+    .contact-chip i { color: #2563eb; }
 
-    /* Interactive 3D Neon Hologram Console */
+    /* Clean Executive Console Card */
     .holo-console {
       position: relative;
-      background: linear-gradient(145deg, rgba(16, 22, 54, 0.85), rgba(7, 9, 24, 0.95));
-      backdrop-filter: blur(24px);
-      border: 1px solid rgba(0, 245, 255, 0.3);
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid #1e293b;
       border-radius: var(--radius-xl);
       padding: 26px;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.75), 0 0 50px rgba(0, 245, 255, 0.18), inset 0 0 30px rgba(139, 92, 246, 0.15);
+      box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.28);
       transform-style: preserve-3d;
       transition: transform 0.2s ease-out;
-    }
-    .holo-console::before {
-      content: '';
-      position: absolute;
-      inset: -2px;
-      border-radius: calc(var(--radius-xl) + 2px);
-      background: linear-gradient(135deg, var(--neon-cyan), transparent 40%, var(--neon-magenta));
-      z-index: -1;
-      opacity: 0.65;
     }
     .console-header {
       display: flex;
@@ -443,10 +585,10 @@
       margin-bottom: 20px;
     }
     .window-dots { display: flex; gap: 7px; }
-    .window-dots span { width: 11px; height: 11px; border-radius: 50%; }
-    .window-dots span:nth-child(1) { background: #ff5f56; box-shadow: 0 0 8px #ff5f56; }
-    .window-dots span:nth-child(2) { background: #ffbd2e; box-shadow: 0 0 8px #ffbd2e; }
-    .window-dots span:nth-child(3) { background: #27c93f; box-shadow: 0 0 8px #27c93f; }
+    .window-dots span { width: 10px; height: 10px; border-radius: 50%; }
+    .window-dots span:nth-child(1) { background: #ef4444; }
+    .window-dots span:nth-child(2) { background: #f59e0b; }
+    .window-dots span:nth-child(3) { background: #10b981; }
 
     .console-tabs {
       display: grid;
@@ -455,22 +597,21 @@
       margin-bottom: 20px;
     }
     .c-tab {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #94a3b8;
       padding: 8px 6px;
-      border-radius: 10px;
+      border-radius: 8px;
       font-size: 0.75rem;
-      font-weight: 700;
+      font-weight: 600;
       text-align: center;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: all 0.2s ease;
     }
     .c-tab.active, .c-tab:hover {
-      background: linear-gradient(135deg, rgba(0, 245, 255, 0.2), rgba(255, 0, 127, 0.2));
-      border-color: var(--neon-cyan);
-      color: #fff;
-      box-shadow: 0 0 15px rgba(0, 245, 255, 0.25);
+      background: #2563eb;
+      border-color: #2563eb;
+      color: #ffffff;
     }
 
     .holo-metric-grid {
@@ -480,57 +621,58 @@
       margin-bottom: 18px;
     }
     .holo-metric {
-      background: rgba(3, 4, 11, 0.65);
+      background: rgba(255, 255, 255, 0.04);
       border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 14px;
+      border-radius: 12px;
       padding: 14px;
     }
     .holo-metric small {
       display: block;
-      font-size: 0.72rem;
+      font-size: 0.68rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--text-muted);
+      color: #94a3b8;
     }
     .holo-metric strong {
       display: block;
       font-family: 'Outfit', sans-serif;
-      font-size: 1.55rem;
-      font-weight: 800;
-      margin-top: 2px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-top: 3px;
+      color: #ffffff !important;
     }
 
     .holo-wave-box {
-      background: rgba(3, 4, 11, 0.7);
-      border: 1px solid rgba(0, 245, 255, 0.2);
-      border-radius: 14px;
-      padding: 14px;
+      background: #020617;
+      border: 1px solid #1e293b;
+      border-radius: 12px;
+      padding: 16px;
     }
     .holo-code-line {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.78rem;
       color: #cbd5e1;
-      line-height: 1.65;
+      line-height: 1.7;
     }
-    .kw { color: var(--neon-magenta); font-weight: 700; }
-    .fn { color: var(--neon-cyan); }
-    .str { color: var(--neon-lime); }
+    .kw { color: #60a5fa; font-weight: 700; }
+    .fn { color: #38bdf8; }
+    .str { color: #34d399; }
 
-    /* Kinetic Neon Marquee */
+    /* Clean Marquee Strip */
     .neon-marquee {
       position: relative;
       z-index: 3;
       padding: 18px 0;
-      background: linear-gradient(90deg, rgba(0, 245, 255, 0.08), rgba(255, 0, 127, 0.08), rgba(139, 92, 246, 0.08));
-      border-top: 1px solid rgba(0, 245, 255, 0.25);
-      border-bottom: 1px solid rgba(255, 0, 127, 0.25);
+      background: #ffffff;
+      border-top: 1px solid var(--border-glass);
+      border-bottom: 1px solid var(--border-glass);
       overflow: hidden;
     }
     .marquee-track {
       display: flex;
-      gap: 42px;
+      gap: 44px;
       width: max-content;
-      animation: marqueeScroll 28s linear infinite;
+      animation: marqueeScroll 32s linear infinite;
     }
     .neon-marquee:hover .marquee-track { animation-play-state: paused; }
     @keyframes marqueeScroll {
@@ -540,102 +682,99 @@
     .marquee-item {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 10px;
       font-family: 'Outfit', sans-serif;
-      font-weight: 800;
-      font-size: 1.05rem;
+      font-weight: 700;
+      font-size: 0.95rem;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #fff;
+      letter-spacing: 0.06em;
+      color: #334155;
       white-space: nowrap;
     }
-    .marquee-item i { color: var(--neon-cyan); text-shadow: 0 0 10px var(--neon-cyan); }
-    .marquee-item.pink i { color: var(--neon-magenta); text-shadow: 0 0 10px var(--neon-magenta); }
+    .marquee-item i { color: #2563eb; }
+    .marquee-item.pink i { color: #4f46e5; }
 
     /* Section Styling */
     section.block {
       position: relative;
       z-index: 3;
-      padding: 96px 0;
+      padding: 64px 0 96px;
     }
     .sec-header {
       text-align: center;
-      max-width: 740px;
-      margin: 0 auto 52px;
+      max-width: 720px;
+      margin: 0 auto 48px;
     }
     .sec-tag {
       display: inline-block;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: var(--neon-magenta);
-      background: rgba(255, 0, 127, 0.1);
-      border: 1px solid rgba(255, 0, 127, 0.35);
-      padding: 6px 16px;
+      letter-spacing: 0.12em;
+      color: #2563eb;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      padding: 5px 14px;
       border-radius: 999px;
       margin-bottom: 14px;
     }
     .sec-header h2 {
-      font-size: clamp(2.1rem, 4vw, 3.2rem);
-      font-weight: 900;
-      line-height: 1.1;
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      font-weight: 800;
+      line-height: 1.12;
       margin-bottom: 14px;
     }
-    .sec-header p { color: var(--text-muted); font-size: 1.06rem; }
+    .sec-header p { color: var(--text-muted); font-size: 1.04rem; }
 
-    /* =========================================================
-       PORTFOLIO SHOWCASE & INTERACTIVE LIVE PREVIEW MODAL
-    ========================================================= */
+    /* Portfolio Showcase */
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
       gap: 10px;
-      margin-bottom: 42px;
+      margin-bottom: 40px;
     }
     .filter-btn {
-      padding: 10px 20px;
+      padding: 9px 18px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
       color: var(--text-muted);
       font-family: 'Outfit', sans-serif;
-      font-weight: 700;
-      font-size: 0.9rem;
+      font-weight: 600;
+      font-size: 0.88rem;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: all 0.2s ease;
     }
     .filter-btn.active, .filter-btn:hover {
-      background: linear-gradient(135deg, var(--neon-cyan), var(--neon-magenta));
-      color: #03040b;
-      border-color: transparent;
-      box-shadow: 0 0 22px rgba(0, 245, 255, 0.4);
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+      box-shadow: var(--shadow-sm);
     }
 
     .portfolio-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 26px;
+      gap: 24px;
     }
     .project-card {
-      background: var(--bg-surface);
-      backdrop-filter: blur(20px);
+      background: #ffffff;
       border: 1px solid var(--border-glass);
       border-radius: var(--radius-xl);
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
     }
     .project-card:hover {
-      transform: translateY(-8px);
-      border-color: var(--neon-cyan);
-      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 35px rgba(0, 245, 255, 0.22);
+      transform: translateY(-6px);
+      border-color: #93c5fd;
+      box-shadow: var(--shadow-lg);
     }
 
-    /* Live Mini Browser Mockup Header inside each Portfolio Card */
     .crm-walkthrough-video {
       position: relative;
       z-index: 5;
@@ -646,16 +785,15 @@
       aspect-ratio: 16 / 9;
       object-fit: contain;
       display: block;
-      background: #0a0f24;
+      background: #0f172a;
       pointer-events: auto;
-      border-radius: 0 0 12px 12px;
     }
     .browser-preview.has-video {
       height: auto !important;
       min-height: 0;
       padding: 0;
       display: block;
-      background: #0a0f24 !important;
+      background: #0f172a !important;
       background-image: none !important;
     }
     .browser-preview.has-video::before {
@@ -668,17 +806,16 @@
       padding: 10px 14px;
       z-index: 6;
       pointer-events: none;
-      background: linear-gradient(180deg, rgba(3,4,11,0.75) 0%, transparent 100%);
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.72) 0%, transparent 100%);
     }
     .browser-preview {
-
       position: relative;
-      height: 210px;
+      height: 206px;
       padding: 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      border-bottom: 1px solid var(--border-glass);
       overflow: hidden;
       background-size: cover;
       background-position: center;
@@ -687,7 +824,7 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(3,4,11,0.35) 0%, rgba(3,4,11,0.75) 100%);
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.25) 0%, rgba(15, 23, 42, 0.68) 100%);
       z-index: 1;
     }
     .preview-shot {
@@ -712,8 +849,8 @@
       height: 36px;
       object-fit: cover;
       border-radius: 6px;
-      border: 1px solid rgba(255,255,255,0.35);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.45);
+      border: 1px solid rgba(255,255,255,0.65);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
     }
     .browser-top {
       display: flex;
@@ -722,70 +859,73 @@
       z-index: 2;
     }
     .b-dots { display: flex; gap: 5px; }
-    .b-dots i { width: 8px; height: 8px; border-radius: 50%; display: block; background: rgba(255,255,255,0.45); }
+    .b-dots i { width: 8px; height: 8px; border-radius: 50%; display: block; background: rgba(255,255,255,0.75); }
     .b-badge {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68rem;
+      font-size: 0.66rem;
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(3, 4, 11, 0.75);
-      border: 1px solid rgba(255, 255, 255, 0.2);
-      color: #fff;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      color: #0f172a !important;
       text-transform: uppercase;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.12);
     }
     .browser-ui-mock {
       z-index: 2;
-      background: rgba(3, 4, 11, 0.68);
-      backdrop-filter: blur(10px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 14px;
-      padding: 14px;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 12px 14px;
     }
     .mock-bar {
-      height: 7px;
+      height: 6px;
       border-radius: 99px;
-      background: rgba(255, 255, 255, 0.18);
-      margin-bottom: 8px;
+      background: rgba(255, 255, 255, 0.25);
+      margin-bottom: 7px;
     }
     .mock-stats {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-top: 10px;
+      gap: 6px;
+      margin-top: 8px;
     }
     .mock-stat {
-      background: rgba(255, 255, 255, 0.06);
-      border-radius: 8px;
-      padding: 6px 8px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 6px;
+      padding: 5px 6px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68rem;
-      color: #e2e8f0;
+      font-size: 0.65rem;
+      color: #f8fafc;
+      text-align: center;
     }
 
     .project-body {
-      padding: 24px;
+      padding: 22px 24px 24px;
       flex: 1;
       display: flex;
       flex-direction: column;
     }
     .project-cat {
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--neon-cyan);
+      letter-spacing: 0.08em;
+      color: #2563eb !important;
       margin-bottom: 6px;
     }
     .project-body h3 {
-      font-size: 1.32rem;
-      font-weight: 800;
+      font-size: 1.24rem;
+      font-weight: 700;
       margin-bottom: 10px;
-      color: #fff;
+      color: #0f172a;
+      line-height: 1.28;
     }
     .project-body p {
-      font-size: 0.92rem;
+      font-size: 0.91rem;
       color: var(--text-muted);
       margin-bottom: 18px;
       flex: 1;
@@ -794,16 +934,16 @@
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
     .project-stack span {
       font-size: 0.72rem;
-      font-weight: 700;
+      font-weight: 600;
       padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: #cbd5e1;
+      border-radius: 6px;
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      color: #334155;
     }
     .project-actions {
       display: flex;
@@ -812,25 +952,24 @@
     .btn-preview {
       flex: 1;
       padding: 11px 16px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, rgba(0, 245, 255, 0.16), rgba(255, 0, 127, 0.16));
-      border: 1px solid rgba(0, 245, 255, 0.4);
-      color: #fff;
+      border-radius: 10px;
+      background: #f8fafc;
+      border: 1px solid var(--border-strong);
+      color: #0f172a;
       font-family: 'Outfit', sans-serif;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 0.88rem;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 8px;
-      transition: all 0.25s ease;
+      transition: all 0.2s ease;
     }
     .btn-preview:hover {
-      background: linear-gradient(135deg, var(--neon-cyan), var(--neon-magenta));
-      color: #03040b;
-      border-color: transparent;
-      box-shadow: 0 0 22px rgba(0, 245, 255, 0.45);
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #2563eb;
     }
 
     /* Interactive Project Inspector Modal */
@@ -838,8 +977,8 @@
       position: fixed;
       inset: 0;
       z-index: 2000;
-      background: rgba(3, 4, 11, 0.86);
-      backdrop-filter: blur(18px);
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(8px);
       display: none;
       align-items: center;
       justify-content: center;
@@ -848,87 +987,94 @@
     .modal-backdrop.open { display: flex; }
     .modal-box {
       width: 100%;
-      max-width: 920px;
+      max-width: 880px;
       max-height: 90vh;
       overflow-y: auto;
-      background: linear-gradient(145deg, #0c1029, #050714);
-      border: 1px solid rgba(0, 245, 255, 0.45);
+      background: #ffffff;
+      border: 1px solid var(--border-glass);
       border-radius: var(--radius-xl);
-      padding: 32px;
-      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.85), 0 0 50px rgba(0, 245, 255, 0.25);
+      padding: 34px;
+      box-shadow: 0 25px 60px rgba(15, 23, 42, 0.25);
       position: relative;
-      animation: modalPop 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      animation: modalPop 0.25s cubic-bezier(0.22, 1, 0.36, 1);
     }
     @keyframes modalPop {
-      from { transform: scale(0.92) translateY(20px); opacity: 0; }
+      from { transform: scale(0.95) translateY(14px); opacity: 0; }
       to { transform: scale(1) translateY(0); opacity: 1; }
     }
     .modal-close {
       position: absolute;
       top: 22px; right: 22px;
-      width: 40px; height: 40px;
+      width: 38px; height: 38px;
       border-radius: 50%;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: #fff;
-      font-size: 1.1rem;
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      color: #334155;
+      font-size: 1rem;
       cursor: pointer;
       display: grid;
       place-items: center;
       transition: all 0.2s ease;
     }
     .modal-close:hover {
-      background: var(--neon-magenta);
-      border-color: var(--neon-magenta);
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
     }
     .modal-demo-frame {
-      margin: 20px 0;
-      background: #03040b;
-      border: 1px solid rgba(0, 245, 255, 0.25);
+      margin: 22px 0;
+      background: #f8fafc;
+      border: 1px solid var(--border-glass);
       border-radius: var(--radius-lg);
       padding: 22px;
     }
+    .modal-demo-frame strong { color: #0f172a !important; }
     .modal-kpis {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 14px;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
     .modal-kpi {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 14px;
+      background: #ffffff;
+      border: 1px solid var(--border-glass);
+      border-radius: 12px;
       padding: 14px;
     }
     .modal-kpi small {
       display: block;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       text-transform: uppercase;
-      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      color: var(--text-subtle);
+      font-weight: 600;
     }
     .modal-kpi strong {
       display: block;
       font-family: 'Outfit', sans-serif;
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--neon-cyan);
-      margin-top: 2px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #2563eb !important;
+      margin-top: 3px;
+    }
+    #modalFeatures {
+      color: #334155 !important;
     }
 
     /* Core Pillars / Services Grid */
     .services-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 28px;
+      gap: 24px;
     }
     .service-card {
       position: relative;
-      background: var(--bg-surface);
-      backdrop-filter: blur(20px);
+      background: #ffffff;
       border: 1px solid var(--border-glass);
       border-radius: var(--radius-xl);
-      padding: 34px;
-      transition: border-color 0.35s ease, box-shadow 0.35s ease, transform 0.25s ease;
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
       overflow: hidden;
     }
     .service-card::before {
@@ -936,33 +1082,36 @@
       position: absolute;
       top: 0; left: 0; right: 0;
       height: 3px;
-      background: var(--card-accent, linear-gradient(90deg, var(--neon-cyan), var(--neon-magenta)));
+      background: var(--card-accent, #2563eb);
     }
     .service-card:hover {
-      border-color: var(--card-border, var(--neon-cyan));
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 35px var(--card-glow, rgba(0, 245, 255, 0.2));
+      border-color: #cbd5e1;
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
     }
     .srv-icon {
-      width: 60px; height: 60px;
-      border-radius: 18px;
+      width: 54px; height: 54px;
+      border-radius: 14px;
       display: grid;
       place-items: center;
-      font-size: 1.55rem;
-      margin-bottom: 22px;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 1.35rem;
+      margin-bottom: 20px;
+      background: #eff6ff !important;
+      border: 1px solid #dbeafe !important;
+      color: #2563eb !important;
+      box-shadow: none !important;
     }
-    .service-card h3 { font-size: 1.5rem; font-weight: 800; margin-bottom: 12px; color: #fff; }
-    .service-card p { color: var(--text-muted); font-size: 0.96rem; margin-bottom: 22px; }
-    .srv-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+    .service-card h3 { font-size: 1.4rem; font-weight: 700; margin-bottom: 10px; color: #0f172a; }
+    .service-card p { color: var(--text-muted); font-size: 0.96rem; margin-bottom: 20px; }
+    .srv-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
     .srv-tags span {
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: #e2e8f0;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      color: #334155;
     }
     .srv-action {
       display: inline-flex;
@@ -970,19 +1119,22 @@
       gap: 8px;
       font-weight: 700;
       font-size: 0.92rem;
+      color: #2563eb !important;
       text-decoration: none;
-      transition: gap 0.25s ease;
+      background: none;
+      border: none;
+      cursor: pointer;
+      transition: gap 0.2s ease;
     }
-    .srv-action:hover { gap: 13px; }
+    .srv-action:hover { gap: 12px; }
 
     /* Interactive ROI & Funnel Simulator */
     .simulator-shell {
-      background: linear-gradient(145deg, rgba(14, 18, 42, 0.88), rgba(5, 7, 19, 0.95));
-      backdrop-filter: blur(24px);
-      border: 1px solid rgba(0, 245, 255, 0.3);
+      background: #ffffff;
+      border: 1px solid var(--border-glass);
       border-radius: var(--radius-xl);
       padding: 40px;
-      box-shadow: 0 30px 75px rgba(0, 0, 0, 0.7), 0 0 40px rgba(139, 92, 246, 0.18);
+      box-shadow: var(--shadow-md);
       display: grid;
       grid-template-columns: 1.1fr 0.9fr;
       gap: 40px;
@@ -994,142 +1146,150 @@
       justify-content: space-between;
       align-items: center;
       margin-bottom: 10px;
-      font-weight: 700;
+      font-weight: 600;
       font-size: 0.95rem;
+      color: #0f172a;
     }
     .sim-val-badge {
       font-family: 'JetBrains Mono', monospace;
-      color: var(--neon-cyan);
-      background: rgba(0, 245, 255, 0.12);
-      border: 1px solid rgba(0, 245, 255, 0.35);
+      color: #1d4ed8;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
       padding: 3px 12px;
       border-radius: 999px;
-      font-size: 0.88rem;
+      font-size: 0.85rem;
+      font-weight: 700;
     }
     input[type="range"].neon-slider {
       -webkit-appearance: none;
       width: 100%;
-      height: 8px;
+      height: 7px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.12);
+      background: #e2e8f0;
       outline: none;
     }
     input[type="range"].neon-slider::-webkit-slider-thumb {
       -webkit-appearance: none;
-      width: 22px; height: 22px;
+      width: 20px; height: 20px;
       border-radius: 50%;
-      background: linear-gradient(135deg, var(--neon-cyan), var(--neon-magenta));
+      background: #2563eb;
       cursor: pointer;
-      box-shadow: 0 0 16px var(--neon-cyan);
-      border: 2px solid #fff;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.35);
+      border: 2px solid #ffffff;
     }
-    .sim-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .sim-pills { display: flex; flex-wrap: wrap; gap: 8px; }
     .sim-pill {
-      padding: 9px 16px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 9px 15px;
+      border-radius: 8px;
+      background: #f8fafc;
+      border: 1px solid var(--border-strong);
       color: var(--text-muted);
-      font-size: 0.85rem;
-      font-weight: 700;
+      font-size: 0.84rem;
+      font-weight: 600;
       cursor: pointer;
-      transition: all 0.25s ease;
+      transition: all 0.2s ease;
     }
     .sim-pill.active, .sim-pill:hover {
-      background: linear-gradient(135deg, var(--neon-cyan), var(--neon-purple));
-      color: #03040b;
-      border-color: transparent;
-      box-shadow: 0 0 20px rgba(0, 245, 255, 0.4);
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
     }
     .sim-results {
-      background: rgba(3, 4, 11, 0.82);
-      border: 1px solid rgba(255, 0, 127, 0.35);
+      background: #0f172a;
+      border: 1px solid #1e293b;
       border-radius: var(--radius-lg);
       padding: 28px;
-      box-shadow: inset 0 0 30px rgba(255, 0, 127, 0.1);
+      color: #ffffff;
     }
     .sim-res-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 16px;
+      gap: 14px;
       margin-bottom: 22px;
     }
     .sim-box {
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(255, 255, 255, 0.05);
       border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 14px;
+      border-radius: 12px;
       padding: 16px;
     }
     .sim-box span {
       display: block;
-      font-size: 0.75rem;
-      color: var(--text-muted);
+      font-size: 0.72rem;
+      color: #94a3b8;
       text-transform: uppercase;
       letter-spacing: 0.06em;
     }
     .sim-box strong {
       display: block;
       font-family: 'Outfit', sans-serif;
-      font-size: 1.75rem;
-      font-weight: 900;
+      font-size: 1.7rem;
+      font-weight: 800;
       margin-top: 4px;
+      color: #ffffff !important;
     }
+    #projRev { color: #38bdf8 !important; }
+    #projLift { color: #34d399 !important; }
 
     /* Contact & Direct Consultation Hub */
     .contact-hub {
       display: grid;
       grid-template-columns: 0.95fr 1.05fr;
-      gap: 36px;
-      background: linear-gradient(145deg, rgba(16, 22, 54, 0.85), rgba(7, 9, 24, 0.95));
-      border: 1px solid rgba(0, 245, 255, 0.35);
+      gap: 40px;
+      background: #ffffff;
+      border: 1px solid var(--border-glass);
       border-radius: var(--radius-xl);
       padding: 44px;
-      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.75), 0 0 50px rgba(0, 245, 255, 0.15);
+      box-shadow: var(--shadow-md);
     }
     .direct-cards {
       display: flex;
       flex-direction: column;
-      gap: 16px;
-      margin-top: 28px;
+      gap: 14px;
+      margin-top: 26px;
     }
     .direct-card {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 14px;
-      padding: 18px 20px;
+      padding: 16px 18px;
       border-radius: var(--radius-lg);
-      background: rgba(3, 4, 11, 0.75);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      transition: all 0.25s ease;
+      background: #f8fafc;
+      border: 1px solid var(--border-glass);
+      transition: all 0.2s ease;
     }
     .direct-card:hover {
-      border-color: var(--neon-cyan);
-      box-shadow: 0 10px 30px rgba(0, 245, 255, 0.18);
+      border-color: #93c5fd;
+      background: #eff6ff;
     }
+    .direct-card a { color: #0f172a !important; }
     .direct-left { display: flex; align-items: center; gap: 14px; }
     .direct-icon {
-      width: 46px; height: 46px;
-      border-radius: 14px;
+      width: 44px; height: 44px;
+      border-radius: 10px;
       display: grid;
       place-items: center;
-      font-size: 1.2rem;
+      font-size: 1.1rem;
+      background: #eff6ff !important;
+      color: #2563eb !important;
+      border: 1px solid #dbeafe;
     }
     .copy-btn {
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      color: #fff;
-      padding: 8px 14px;
-      border-radius: 10px;
+      background: #ffffff;
+      border: 1px solid var(--border-strong);
+      color: #334155;
+      padding: 7px 14px;
+      border-radius: 8px;
       font-size: 0.78rem;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
       transition: all 0.2s ease;
     }
     .copy-btn:hover {
-      background: var(--neon-cyan);
-      color: #03040b;
-      border-color: var(--neon-cyan);
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
     }
 
     .lead-form {
@@ -1140,37 +1300,38 @@
     .lead-form .full { grid-column: 1 / -1; }
     .field-group label {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-muted);
-      margin-bottom: 7px;
+      letter-spacing: 0.06em;
+      color: #334155;
+      margin-bottom: 6px;
     }
     .field-group input, .field-group select, .field-group textarea {
       width: 100%;
-      background: rgba(3, 4, 11, 0.85);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 12px;
-      padding: 13px 16px;
-      color: #fff;
+      background: #f8fafc;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: #0f172a;
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       outline: none;
-      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
     }
     .field-group input:focus, .field-group select:focus, .field-group textarea:focus {
-      border-color: var(--neon-cyan);
-      box-shadow: 0 0 0 3px rgba(0, 245, 255, 0.2);
+      background: #ffffff;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
     }
 
     /* Footer */
     footer {
       position: relative;
       z-index: 3;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      padding: 44px 0 36px;
-      background: rgba(3, 4, 11, 0.92);
+      border-top: 1px solid var(--border-glass);
+      padding: 40px 0 32px;
+      background: #ffffff;
     }
     .footer-inner {
       display: flex;
@@ -1179,6 +1340,44 @@
       justify-content: space-between;
       gap: 20px;
     }
+    footer a { color: #334155 !important; }
+    footer a:hover { color: #2563eb !important; }
+
+    /* Mobile Bottom Tab Bar */
+    .mobile-tab-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 1001;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border-glass);
+      padding: 6px 8px;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+      box-shadow: 0 -6px 24px rgba(15, 23, 42, 0.08);
+    }
+    .mobile-tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: 'Outfit', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 600;
+      padding: 6px 2px;
+      border-radius: 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      cursor: pointer;
+    }
+    .mobile-tab-btn.active {
+      background: #eff6ff;
+      color: #2563eb;
+    }
 
     /* Floating WhatsApp Action */
     .wa-floating {
@@ -1186,22 +1385,20 @@
       bottom: 26px;
       right: 26px;
       z-index: 999;
-      width: 62px; height: 62px;
+      width: 58px; height: 58px;
       border-radius: 50%;
-      background: linear-gradient(135deg, #25d366, #10b981);
-      color: #03040b;
+      background: #16a34a;
+      color: #ffffff;
       display: grid;
       place-items: center;
-      font-size: 1.75rem;
+      font-size: 1.65rem;
       text-decoration: none;
-      box-shadow: 0 0 30px rgba(37, 211, 102, 0.6);
-      animation: waPulse 2.6s infinite;
-      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+      box-shadow: 0 8px 24px rgba(22, 163, 74, 0.4);
+      transition: transform 0.25s ease, background-color 0.2s ease;
     }
-    .wa-floating:hover { transform: scale(1.14) rotate(8deg); }
-    @keyframes waPulse {
-      0%, 100% { box-shadow: 0 0 28px rgba(37, 211, 102, 0.55); }
-      50% { box-shadow: 0 0 45px rgba(37, 211, 102, 0.9), 0 0 0 12px rgba(37, 211, 102, 0.15); }
+    .wa-floating:hover {
+      background: #15803d;
+      transform: scale(1.08);
     }
 
     /* Toast Notification */
@@ -1211,805 +1408,678 @@
       left: 50%;
       transform: translateX(-50%) translateY(100px);
       z-index: 9999;
-      background: rgba(7, 9, 24, 0.95);
-      border: 1px solid var(--neon-cyan);
-      color: #fff;
+      background: #0f172a;
+      border: 1px solid #334155;
+      color: #ffffff;
       padding: 12px 24px;
       border-radius: 999px;
-      font-weight: 700;
-      font-size: 0.9rem;
-      box-shadow: 0 0 30px rgba(0, 245, 255, 0.4);
+      font-weight: 600;
+      font-size: 0.88rem;
+      box-shadow: 0 12px 30px rgba(15, 23, 42, 0.25);
       opacity: 0;
-      transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
       pointer-events: none;
     }
     #neon-toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
 
     @media (max-width: 1080px) {
       .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+      .spotlight-grid { grid-template-columns: repeat(2, 1fr); }
       .hero-grid, .simulator-shell, .contact-hub { grid-template-columns: 1fr; }
     }
-    @media (max-width: 768px) {
-      .nav-links { display: none; }
-      .portfolio-grid, .services-grid, .lead-form, .sim-res-grid, .modal-kpis { grid-template-columns: 1fr; }
-      .simulator-shell, .contact-hub, .modal-box { padding: 24px 18px; }
+    @media (max-width: 920px) {
+      .nav-tabs { display: none; }
+      .mobile-tab-bar { display: grid; }
+      body { padding-bottom: 74px; }
+      .wa-floating { bottom: 86px; }
     }
+    @media (max-width: 768px) {
+      .portfolio-grid, .services-grid, .lead-form, .sim-res-grid, .modal-kpis, .spotlight-grid { grid-template-columns: 1fr; }
+      .simulator-shell, .contact-hub, .modal-box { padding: 24px 18px; }
+      .page-hero-strip { padding-top: 104px; }
+    }
+  
+    .sk-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:14px}
+    .sk-tab{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px;border-radius:12px;border:1px solid rgba(148,163,184,.25);background:rgba(148,163,184,.08);color:#cbd5e1;font:700 .78rem 'Outfit',sans-serif;cursor:pointer;transition:.35s}
+    .sk-tab i{font-size:1.35rem;color:#93c5fd;transition:transform .45s cubic-bezier(.3,1.8,.5,1)}
+    .sk-tab.active{background:linear-gradient(160deg,#2563eb,#4f46e5);border-color:#60a5fa;color:#fff;transform:translateY(-3px);box-shadow:0 10px 24px rgba(37,99,235,.4)}
+    .sk-tab.active i{color:#fff;transform:scale(1.25) rotate(-8deg)}
+    .sk-tab b{position:absolute;left:0;bottom:0;height:3px;width:0;background:#34d399}
+    .sk-tab.active b{animation:skFill 4.5s linear forwards}
+    .holo-console:hover .sk-tab b,.holo-console:focus-within .sk-tab b{animation-play-state:paused}
+    @keyframes skFill{to{width:100%}}
+    .sk-stage{display:grid;padding:0 14px 14px}
+    .sk-pane{grid-area:1/1;visibility:hidden;transition:visibility 0s .25s}
+    .sk-pane.active{visibility:visible;transition:none}
+    .sk-row{width:100%;display:flex;align-items:center;gap:10px;margin-bottom:6px;padding:10px 12px;border-radius:10px;border:1px solid rgba(148,163,184,.18);background:rgba(148,163,184,.07);color:#e2e8f0;font:600 .82rem 'Plus Jakarta Sans',sans-serif;text-align:left;cursor:pointer;opacity:0;transform:translateX(28px);transition:opacity .25s,transform .25s,background .2s}
+    .sk-pane.active .sk-row{opacity:1;transform:none;transition:opacity .45s calc(var(--i)*80ms),transform .45s calc(var(--i)*80ms),background .2s}
+    .sk-row:hover{background:rgba(59,130,246,.25)}
+    .sk-row em{width:8px;height:8px;flex:none;border-radius:50%;background:#34d399;animation:skPulse 2s infinite}
+    .sk-row span{flex:1}
+    .sk-row>i{font-size:.65rem;color:#93c5fd}
+    .sk-live{animation:skBlink 1.6s infinite}
+    @keyframes skPulse{0%{box-shadow:0 0 0 0 rgba(52,211,153,.6)}70%,100%{box-shadow:0 0 0 7px rgba(52,211,153,0)}}
+    @keyframes skBlink{50%{opacity:.3}}
+    .sk-ai{text-align:center;padding:28px 10px 10px;color:#94a3b8;font-size:.82rem}
+    .sk-wave{display:flex;justify-content:center;align-items:center;gap:5px;height:80px;margin-bottom:14px}
+    .sk-wave i{width:5px;height:14px;border-radius:4px;background:linear-gradient(#60a5fa,#34d399);animation:skWave 1.1s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-137ms)}
+    @keyframes skWave{to{height:68px}}
+    @media (prefers-reduced-motion:reduce){.sk-tab b,.sk-wave i,.sk-row em,.sk-live{animation:none!important}.sk-row,.sk-tab{transition:none!important}}
   </style>
 </head>
 <body>
 
-  <!-- Scroll Neon Progress Beam -->
+  <!-- Scroll Progress Beam -->
   <div id="scroll-beam"></div>
 
-  <!-- Interactive Particle Network Canvas -->
+  <!-- Subtle Particle Network Canvas -->
   <canvas id="neon-canvas"></canvas>
 
   <!-- Cursor Glow -->
   <div id="cursor-glow"></div>
 
-  <!-- Ambient Neon Orbs -->
+  <!-- Soft Ambient Accents -->
   <div class="neon-orb orb-cyan"></div>
   <div class="neon-orb orb-magenta"></div>
   <div class="neon-orb orb-purple"></div>
 
   <!-- Toast Banner -->
-  <div id="neon-toast"><i class="fa-solid fa-bolt" style="color: var(--neon-cyan); margin-right: 8px;"></i><span id="toast-msg">Copied!</span></div>
+  <div id="neon-toast"><i class="fa-solid fa-check-circle" style="color: #34d399; margin-right: 8px;"></i><span id="toast-msg">Copied!</span></div>
 
-  <!-- Floating Glass Navbar -->
+  <!-- Floating Glass Navbar with Tab Navigation -->
   <header class="navbar" id="navbar">
-    <a href="#top" class="brand-logo">
-      <div class="brand-badge">LG</div>
+    <button type="button" class="brand-logo" data-tab-target="overview" style="background:none;border:none;cursor:pointer;text-align:left;">
+      <div class="brand-badge"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect x="9" y="11" width="9" height="9" rx="2.5" fill="#fff" opacity=".55"/><rect x="9" y="22" width="9" height="9" rx="2.5" fill="#fff"/><rect x="20" y="22" width="9" height="9" rx="2.5" fill="#fff" opacity=".8"/><path d="M20.5 19.5 25 15" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round"/><rect x="24" y="7" width="9" height="9" rx="2.5" fill="#34d399"/></svg></div>
       <div class="brand-text">
         <strong>LAUNCHGRID</strong>
         <span>Web · Ads · Apps · AI</span>
       </div>
-    </a>
+    </button>
 
-    <ul class="nav-links">
-      <li><a href="#portfolio">Live Portfolio</a></li>
-      <li><a href="#services">Capabilities</a></li>
-      <li><a href="#simulator">Growth Simulator</a></li>
-      <li><a href="#contact">Direct Contact</a></li>
+    <ul class="nav-tabs" role="tablist" aria-label="Portfolio Pages">
+      <li><button type="button" class="nav-tab-btn active" role="tab" aria-selected="true" data-tab-target="overview"><i class="fa-solid fa-sparkles"></i> Overview</button></li>
+      <li><button type="button" class="nav-tab-btn" role="tab" aria-selected="false" data-tab-target="portfolio"><i class="fa-solid fa-layer-group"></i> Portfolio (10)</button></li>
+      <li><button type="button" class="nav-tab-btn" role="tab" aria-selected="false" data-tab-target="capabilities"><i class="fa-solid fa-cubes"></i> Capabilities</button></li>
+      <li><button type="button" class="nav-tab-btn" role="tab" aria-selected="false" data-tab-target="simulator"><i class="fa-solid fa-gauge-high"></i> Simulator</button></li>
+      <li><button type="button" class="nav-tab-btn" role="tab" aria-selected="false" data-tab-target="contact"><i class="fa-solid fa-paper-plane"></i> Contact</button></li>
     </ul>
 
-    <a href="https://wa.me/923215974749?text=Hi%20Sheheryar%2C%20I%20saw%20your%20HTML%20portfolio%20projects%20and%20want%20to%20build%20a%20custom%20solution." target="_blank" class="btn-neon btn-primary-neon ripple-el" style="padding: 10px 20px; font-size: 0.88rem;">
+    <button type="button" data-tab-target="contact" class="btn-neon btn-primary-neon ripple-el" style="padding: 10px 20px; font-size: 0.88rem;">
       <i class="fa-brands fa-whatsapp"></i> Let's Scale
-    </a>
+    </button>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero" id="top">
-    <div class="container">
-      <div class="hero-grid">
-        <!-- Left Copy -->
-        <div class="hero-reveal">
-          <div class="status-pill">
-            <span class="pulse-beacon"></span>
-            9+ Live Production Systems &amp; HTML Builds Deployed
-          </div>
-
-          <h1>
-            Building <span class="text-neon-gradient">High-Velocity</span> Web Apps, Funnels &amp; AI Systems
-          </h1>
-
-          <div class="typewriter-bar">
-            <span>&gt;</span>
-            <span id="typewriter-text"></span>
-            <span class="typewriter-cursor"></span>
-          </div>
-
-          <p class="hero-desc">
-            From real-time multi-role <strong>Cloud CRMs</strong> and <strong>AI Sales Rebuttal Extensions</strong> to conversion-engineered <strong>Lead Generation Landing Pages</strong> and <strong>Corporate Websites</strong>—every build is tailored strictly to buyer requirements.
-          </p>
-
-          <div class="hero-cta-group">
-            <a href="#portfolio" class="btn-neon btn-primary-neon ripple-el">
-              <i class="fa-solid fa-grid-2"></i> Inspect Live HTML Projects
-            </a>
-            <a href="#contact" class="btn-neon btn-glass-neon ripple-el">
-              <i class="fa-solid fa-rocket"></i> Request Custom Build
-            </a>
-          </div>
-
-          <div class="hero-contact-strip">
-            <a href="tel:03215974749" class="contact-chip">
-              <i class="fa-solid fa-phone-volume"></i>
-              <span class="mono-font">0321-5974749</span>
-            </a>
-            <a href="mailto:sheheryarsajid9@gmail.com" class="contact-chip">
-              <i class="fa-solid fa-envelope"></i>
-              <span>sheheryarsajid9@gmail.com</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Right Interactive 3D Hologram Console -->
-        <div class="hero-reveal">
-          <div class="holo-console" id="holoConsole">
-            <div class="console-header">
-              <div class="window-dots">
-                <span></span><span></span><span></span>
-              </div>
-              <span class="mono-font" style="font-size: 0.75rem; color: var(--neon-cyan);">PORTFOLIO_ARCHIVE // LIVE_BUILDS</span>
-              <span style="font-size: 0.72rem; color: var(--neon-lime); font-weight: 700;">● VERIFIED</span>
+  <!-- =========================================================
+       PAGE 1: OVERVIEW (HOME)
+  ========================================================= -->
+  <div class="tab-page active" id="page-overview" role="tabpanel">
+    <section class="hero" id="top">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-reveal">
+            <div class="status-pill">
+              <span class="pulse-beacon"></span>
+              10 Live Production Systems &amp; HTML Builds Deployed
             </div>
 
-            <div class="console-tabs" id="consoleTabs">
-              <button type="button" class="c-tab active" data-mode="crm">Cloud CRM</button>
-              <button type="button" class="c-tab" data-mode="funnels">US Funnels</button>
-              <button type="button" class="c-tab" data-mode="ai">AI Copilot</button>
-              <button type="button" class="c-tab" data-mode="corp">Websites</button>
+            <h1>
+              Building <span class="text-neon-gradient">High-Velocity</span> Web Apps, Funnels &amp; AI Systems
+            </h1>
+
+            <div class="typewriter-bar">
+              <span>&gt;</span>
+              <span id="typewriter-text"></span>
+              <span class="typewriter-cursor"></span>
             </div>
 
-            <div class="holo-metric-grid">
-              <div class="holo-metric">
-                <small id="m1Label">ACTIVE USER ROLES</small>
-                <strong id="m1Val" style="color: var(--neon-cyan);">Admin / Agent / Buyer</strong>
-              </div>
-              <div class="holo-metric">
-                <small id="m2Label">SYNC ARCHITECTURE</small>
-                <strong id="m2Val" style="color: var(--neon-magenta);">Real-Time Cloud</strong>
-              </div>
-              <div class="holo-metric">
-                <small id="m3Label">DUPLICATE PROTECTION</small>
-                <strong id="m3Val" style="color: var(--neon-lime);">Per-Buyer Lock</strong>
-              </div>
-              <div class="holo-metric">
-                <small id="m4Label">PAYROLL ENGINE</small>
-                <strong id="m4Val" style="color: var(--neon-amber);">Auto PKR Calc</strong>
-              </div>
+            <p class="hero-desc">
+              From real-time multi-role <strong>Cloud CRMs</strong> and <strong>AI Sales Rebuttal Extensions</strong> to conversion-engineered <strong>Lead Generation Landing Pages</strong> and <strong>Corporate Websites</strong>—every build is organized into dedicated tabs for fast inspection.
+            </p>
+
+            <div class="hero-cta-group">
+              <button type="button" data-tab-target="portfolio" class="btn-neon btn-primary-neon ripple-el">
+                <i class="fa-solid fa-layer-group"></i> Open Live Portfolio Tab
+              </button>
+              <button type="button" data-tab-target="contact" class="btn-neon btn-glass-neon ripple-el">
+                <i class="fa-solid fa-rocket"></i> Request Custom Build
+              </button>
             </div>
 
-            <div class="holo-wave-box">
-              <div class="holo-code-line" id="consoleCode">
-                <div><span class="kw">const</span> <span class="fn">hotlineCloudCRM</span> = <span class="kw">async</span> (role) =&gt; {</div>
-                <div>&nbsp;&nbsp;<span class="kw">await</span> enforceRBAC(role, [<span class="str">"Admin"</span>, <span class="str">"Agent"</span>, <span class="str">"Buyer"</span>]);</div>
-                <div>&nbsp;&nbsp;<span class="kw">await</span> validatePerBuyerDuplicate(lead.phone);</div>
-                <div>&nbsp;&nbsp;<span class="kw">return</span> syncWeeklyPKRPayroll();</div>
-                <div>};</div>
+            <div class="hero-contact-strip">
+              <a href="tel:03215974749" class="contact-chip">
+                <i class="fa-solid fa-phone-volume"></i>
+                <span class="mono-font">0321-5974749</span>
+              </a>
+              <a href="mailto:sheheryarsajid9@gmail.com" class="contact-chip">
+                <i class="fa-solid fa-envelope"></i>
+                <span>sheheryarsajid9@gmail.com</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-reveal">
+            <div class="holo-console" id="holoConsole">
+              <div class="console-header">
+                <div class="window-dots"><span></span><span></span><span></span></div>
+                <span style="font-size:.8rem;color:#93c5fd;font-weight:700;">Key skills and deployed projects</span>
+                <span style="font-size:.72rem;color:#34d399;font-weight:700;"><span class="sk-live">●</span> 10 live</span>
               </div>
+              <div class="sk-tabs"><button type="button" class="sk-tab active" aria-pressed="true"><i class="fa-solid fa-pen-ruler"></i><span>UI/UX Design</span><b></b></button><button type="button" class="sk-tab" aria-pressed="false"><i class="fa-solid fa-mobile-screen"></i><span>Web & Mobile Apps</span><b></b></button><button type="button" class="sk-tab" aria-pressed="false"><i class="fa-solid fa-robot"></i><span>AI-Based Tools</span><b></b></button></div>
+              <div class="sk-stage"><div class="sk-pane active"><button type="button" class="sk-row open-modal-btn" data-project="voxscale" style="--i:0"><em></em><span>Voxscale Agency Platform</span><i class="fa-solid fa-chevron-right"></i></button><button type="button" class="sk-row open-modal-btn" data-project="telecom" style="--i:1"><em></em><span>Hotline Telecom &amp; BPO Website</span><i class="fa-solid fa-chevron-right"></i></button><button type="button" class="sk-row open-modal-btn" data-project="realestate" style="--i:2"><em></em><span>Al-Makkah Property Advisors</span><i class="fa-solid fa-chevron-right"></i></button><button type="button" class="sk-row open-modal-btn" data-project="academic" style="--i:3"><em></em><span>Academic Research Portfolio</span><i class="fa-solid fa-chevron-right"></i></button><button type="button" class="sk-row open-modal-btn" data-project="auto" style="--i:4"><em></em><span>Auto Insurance Funnel</span><i class="fa-solid fa-chevron-right"></i></button><button type="button" class="sk-row open-modal-btn" data-project="home" style="--i:5"><em></em><span>Home Improvement &amp; MVA Funnels</span><i class="fa-solid fa-chevron-right"></i></button></div><div class="sk-pane"><button type="button" class="sk-row open-modal-btn" data-project="crm" style="--i:0"><em></em><span>Leads Cloud CRM</span><i class="fa-solid fa-chevron-right"></i></button><button type="button" class="sk-row open-modal-btn" data-project="safari" style="--i:1"><em></em><span>Desert Safari Booking App</span><i class="fa-solid fa-chevron-right"></i></button><button type="button" class="sk-row open-modal-btn" data-project="saadi" style="--i:2"><em></em><span>Saadi Motors Live Bidding</span><i class="fa-solid fa-chevron-right"></i></button></div><div class="sk-pane"><button type="button" class="sk-row open-modal-btn" data-project="aicopilot" style="--i:0"><em></em><span>Live AI Sales Rebuttal Assistant</span><i class="fa-solid fa-chevron-right"></i></button><div class="sk-ai" aria-hidden="true"><div class="sk-wave"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i><i style="--i:6"></i><i style="--i:7"></i><i style="--i:8"></i><i style="--i:9"></i><i style="--i:10"></i><i style="--i:11"></i><i style="--i:12"></i><i style="--i:13"></i><i style="--i:14"></i><i style="--i:15"></i><i style="--i:16"></i><i style="--i:17"></i><i style="--i:18"></i><i style="--i:19"></i><i style="--i:20"></i><i style="--i:21"></i><i style="--i:22"></i><i style="--i:23"></i></div><p>Listens to the live call and suggests the rebuttal on screen.</p></div></div></div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Kinetic Neon Marquee -->
-  <div class="neon-marquee">
-    <div class="marquee-track">
-      <div class="marquee-item"><i class="fa-solid fa-database"></i> Multi-Role Cloud Lead CRM</div>
-      <div class="marquee-item pink"><i class="fa-solid fa-headset"></i> Real-Time AI Sales Rebuttal Copilot</div>
-      <div class="marquee-item"><i class="fa-solid fa-car-burst"></i> US Auto &amp; Home Insurance Funnels</div>
-      <div class="marquee-item pink"><i class="fa-solid fa-bullhorn"></i> Voxscale Digital Agency Platform</div>
-      <div class="marquee-item"><i class="fa-solid fa-building"></i> Al-Makkah Real Estate Portal</div>
-      <div class="marquee-item pink"><i class="fa-solid fa-graduation-cap"></i> Academic Writing Portfolio</div>
-      <div class="marquee-item"><i class="fa-solid fa-database"></i> Multi-Role Cloud Lead CRM</div>
-      <div class="marquee-item pink"><i class="fa-solid fa-headset"></i> Real-Time AI Sales Rebuttal Copilot</div>
-      <div class="marquee-item"><i class="fa-solid fa-car-burst"></i> US Auto &amp; Home Insurance Funnels</div>
-      <div class="marquee-item pink"><i class="fa-solid fa-bullhorn"></i> Voxscale Digital Agency Platform</div>
-      <div class="marquee-item"><i class="fa-solid fa-building"></i> Al-Makkah Real Estate Portal</div>
-      <div class="marquee-item pink"><i class="fa-solid fa-graduation-cap"></i> Academic Writing Portfolio</div>
+    <!-- Kinetic Marquee -->
+    <div class="neon-marquee">
+      <div class="marquee-track">
+        <div class="marquee-item"><i class="fa-solid fa-database"></i> Multi-Role Cloud Lead CRM</div>
+        <div class="marquee-item pink"><i class="fa-solid fa-headset"></i> Real-Time AI Sales Rebuttal Copilot</div>
+        <div class="marquee-item"><i class="fa-solid fa-car-burst"></i> US Auto &amp; Home Insurance Funnels</div>
+        <div class="marquee-item pink"><i class="fa-solid fa-bullhorn"></i> Voxscale Digital Agency Platform</div>
+        <div class="marquee-item"><i class="fa-solid fa-building"></i> Al-Makkah Real Estate Portal</div>
+        <div class="marquee-item pink"><i class="fa-solid fa-graduation-cap"></i> Academic Writing Portfolio</div>
+        <div class="marquee-item"><i class="fa-solid fa-database"></i> Multi-Role Cloud Lead CRM</div>
+        <div class="marquee-item pink"><i class="fa-solid fa-headset"></i> Real-Time AI Sales Rebuttal Copilot</div>
+        <div class="marquee-item"><i class="fa-solid fa-car-burst"></i> US Auto &amp; Home Insurance Funnels</div>
+        <div class="marquee-item pink"><i class="fa-solid fa-bullhorn"></i> Voxscale Digital Agency Platform</div>
+        <div class="marquee-item"><i class="fa-solid fa-building"></i> Al-Makkah Real Estate Portal</div>
+        <div class="marquee-item pink"><i class="fa-solid fa-graduation-cap"></i> Academic Writing Portfolio</div>
+      </div>
     </div>
+
+    
+    
   </div>
 
   <!-- =========================================================
-       SHOWCASE SECTION: REAL HTML PROJECTS & PORTFOLIO BUILDS
+       PAGE 2: LIVE PORTFOLIO
   ========================================================= -->
-  <section class="block" id="portfolio">
-    <div class="container">
-      <div class="sec-header scroll-reveal">
-        <span class="sec-tag">// Shipped HTML Builds &amp; Case Studies</span>
-        <h2>Featured <span class="text-neon-gradient">Portfolio Systems</span></h2>
-        <p>Explore the actual web applications, cloud CRMs, AI tools, high-converting Meta Ads landing pages, and corporate websites engineered and deployed.</p>
-      </div>
-
-      <!-- Category Filters -->
-      <div class="filter-bar scroll-reveal" id="portfolioFilters">
-        <button type="button" class="filter-btn active" data-filter="all">All Builds (10)</button>
-        <button type="button" class="filter-btn" data-filter="apps">Custom Apps &amp; CRM</button>
-        <button type="button" class="filter-btn" data-filter="funnels">Lead Gen &amp; Meta Funnels</button>
-        <button type="button" class="filter-btn" data-filter="ai">AI Solutions</button>
-        <button type="button" class="filter-btn" data-filter="websites">Corporate &amp; Brand Sites</button>
-      </div>
-
-      <!-- Portfolio Grid -->
-      <div class="portfolio-grid" id="portfolioGrid">
-
-        <!-- Project 1: Hotline BPO Cloud Lead CRM -->
-        <article class="project-card scroll-reveal" data-category="apps" data-project="crm">
-          <div class="browser-preview has-video">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-cyan);">SaaS / Cloud CRM · Walkthrough</span>
-            </div>
-            <video
-              class="crm-walkthrough-video"
-              src="insurance-leads-crm-walkthrough.mp4"
-              controls
-              playsinline
-              preload="auto"
-              controlslist="nodownload"
-              style="display:block; width:100%; background:#0a0f24; border:none;">
-              <source src="insurance-leads-crm-walkthrough.mp4" type="video/mp4">
-              Your browser does not support the video tag.
-            </video>
+  <div class="tab-page" id="page-portfolio" role="tabpanel">
+    <div class="page-hero-strip">
+      <div class="container">
+        <div class="page-hero-card">
+          <div>
+            <div class="page-breadcrumb"><i class="fa-solid fa-layer-group"></i> Page 02 / Live Portfolio</div>
+            <h1 style="font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 800;">Shipped HTML Builds &amp; Case Studies</h1>
           </div>
-          <div class="project-body">
-            <span class="project-cat">Custom Enterprise Web App</span>
-            <h3>Hotline BPO &amp; Insurance Leads Cloud CRM</h3>
-            <p>Full-featured multi-role cloud CRM with isolated Admin, Agent, and Buyer logins, per-buyer duplicate phone validation, live campaign cap toggles, US People Search lookup, and automated weekly PKR salary calculation.</p>
-            <div class="project-stack">
-              <span>Single-File HTML5</span>
-              <span>Firebase Realtime DB</span>
-              <span>Role-Based Access</span>
-              <span>Auto Payroll</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="crm">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 2: Real-Time AI Sales Rebuttal Chrome Extension -->
-        <article class="project-card scroll-reveal" data-category="ai" data-project="aicopilot">
-          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80');">
-            <img class="preview-shot" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-magenta);">AI / Chrome Extension</span>
-            </div>
-            <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: var(--neon-magenta);"></div>
-              <div class="mock-bar" style="width: 48%;"></div>
-              <div class="mock-stats">
-                <div class="mock-stat">Live Audio</div><div class="mock-stat"><1s Rebuttal</div><div class="mock-stat">Serverless</div>
-              </div>
-            </div>
-            
-          </div>
-          <div class="project-body">
-            <span class="project-cat" style="color: var(--neon-lime);">AI-Based Solution</span>
-            <h3>Live AI Call Center Sales Rebuttal Assistant</h3>
-            <p>Serverless browser extension capturing headset &amp; system audio streams in real time to transcribe customer objections and generate instant, high-converting AI sales rebuttals for live agents.</p>
-            <div class="project-stack">
-              <span>Chrome Extension</span>
-              <span>Web Audio API</span>
-              <span>Real-Time LLM</span>
-              <span>Zero Backend</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="aicopilot">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 3: US Auto Insurance Rate Comparison Funnel -->
-        <article class="project-card scroll-reveal" data-category="funnels" data-project="auto">
-          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80');">
-            <img class="preview-shot" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-lime);">Meta Ads Funnel</span>
-            </div>
-            <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: var(--neon-lime);"></div>
-              <div class="mock-bar" style="width: 48%;"></div>
-              <div class="mock-stats">
-                <div class="mock-stat">Ringba DNI</div><div class="mock-stat">ZIP Qualifier</div><div class="mock-stat">TCPA Ready</div>
-              </div>
-            </div>
-            
-          </div>
-          <div class="project-body">
-            <span class="project-cat" style="color: var(--neon-magenta);">High-Converting Landing Page</span>
-            <h3>Hotline Auto Insurance Rate Comparison Funnel</h3>
-            <p>US-market multi-step auto insurance quote funnel comparing Allstate, Progressive, Geico, and Nationwide with dynamic ZIP code qualification, Ringba call tracking, and instant webhook lead routing.</p>
-            <div class="project-stack">
-              <span>Conversion UI</span>
-              <span>Ringba Call Tags</span>
-              <span>Apps Script Webhook</span>
-              <span>GitHub Pages</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="auto">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 4: Homeowners & Roofing/HVAC Lead Gen Funnels -->
-        <article class="project-card scroll-reveal" data-category="funnels" data-project="home">
-          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80');">
-            <img class="preview-shot" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-amber);">Homeowners Funnel</span>
-            </div>
-            <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: var(--neon-amber);"></div>
-              <div class="mock-bar" style="width: 48%;"></div>
-              <div class="mock-stats">
-                <div class="mock-stat">Roof Age Tags</div><div class="mock-stat">Bundle Upsell</div><div class="mock-stat">Click-to-Call</div>
-              </div>
-            </div>
-            
-          </div>
-          <div class="project-body">
-            <span class="project-cat" style="color: #a78bfa;">Meta Ads &amp; Lead Capture</span>
-            <h3>US Home Improvement, Roofing &amp; MVA Lead Funnels</h3>
-            <p>Suite of high-intent US landing pages engineered for Meta Ads traffic across Homeowners Insurance, Roofing, HVAC, and Motor Vehicle Accident verticals with automated CRM &amp; call routing.</p>
-            <div class="project-stack">
-              <span>Meta Pixel / CAPI</span>
-              <span>Multi-Step Forms</span>
-              <span>Instant Lead Sync</span>
-              <span>Sub-Second Load</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="home">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 5: Voxscale Agency Website -->
-        <article class="project-card scroll-reveal" data-category="websites" data-project="voxscale">
-          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80');">
-            <img class="preview-shot" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: #60a5fa;">Agency Site</span>
-            </div>
-            <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: #60a5fa;"></div>
-              <div class="mock-bar" style="width: 48%;"></div>
-              <div class="mock-stats">
-                <div class="mock-stat">US Lead Gen</div><div class="mock-stat">Call Floor</div><div class="mock-stat">Brand UI</div>
-              </div>
-            </div>
-            
-          </div>
-          <div class="project-body">
-            <span class="project-cat">Corporate Agency Website</span>
-            <h3>Voxscale Agency — Performance Marketing Platform</h3>
-            <p>Executive corporate web presence for Voxscale Agency showcasing US digital advertising capabilities, inbound pay-per-call generation, and high-intent buyer acquisition funnels.</p>
-            <div class="project-stack">
-              <span>Modern HTML/CSS</span>
-              <span>Interactive UI</span>
-              <span>Lead Gen Focus</span>
-              <span>Responsive Grid</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="voxscale">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 6: Hotline Telecom Corporate Portal -->
-        <article class="project-card scroll-reveal" data-category="websites" data-project="telecom">
-          <div class="browser-preview has-video">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-cyan);">Telecom Platform · Promo</span>
-            </div>
-            <video
-              class="crm-walkthrough-video"
-              src="Hotline_Telecom_Portfolio_Promo.mp4"
-              controls
-              playsinline
-              preload="auto"
-              controlslist="nodownload"
-              style="display:block; width:100%; background:#0a0f24; border:none;">
-              <source src="Hotline_Telecom_Portfolio_Promo.mp4" type="video/mp4">
-              Your browser does not support the video tag.
-            </video>
-          </div>
-          <div class="project-body">
-            <span class="project-cat" style="color: #60a5fa;">Corporate BPO Website</span>
-            <h3>Hotline Telecom &amp; BPO Corporate Website</h3>
-            <p>Enterprise corporate website presenting 10+ years of BPO operations, outbound &amp; inbound campaign infrastructure, compliance standards, and client onboarding workflows.</p>
-            <div class="project-stack">
-              <span>Corporate Identity</span>
-              <span>Service Showcase</span>
-              <span>Client Onboarding</span>
-              <span>Fast Static HTML</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="telecom">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 7: Al-Makkah Property Advisors -->
-        <article class="project-card scroll-reveal" data-category="websites" data-project="realestate">
-          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80');">
-            <img class="preview-shot" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-amber);">Real Estate Brand</span>
-            </div>
-            <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: var(--neon-amber);"></div>
-              <div class="mock-bar" style="width: 48%;"></div>
-              <div class="mock-stats">
-                <div class="mock-stat">Listings</div><div class="mock-stat">Areas</div><div class="mock-stat">Valuation</div>
-              </div>
-            </div>
-            
-          </div>
-          <div class="project-body">
-            <span class="project-cat" style="color: var(--neon-amber);">Real Estate Brokerage Website</span>
-            <h3>Al-Makkah Property Advisors Web Platform</h3>
-            <p>Trust-driven property brokerage website built for a 40+ year real estate legacy in Mehria Town, Attock—featuring residential plots, houses, commercial land listings, and instant WhatsApp buyer inquiries.</p>
-            <div class="project-stack">
-              <span>Property Listings</span>
-              <span>WhatsApp Integration</span>
-              <span>Bespoke Branding</span>
-              <span>Mobile-First</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="realestate">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 8: Areeha Tufail Academic Writing Portfolio -->
-        <article class="project-card scroll-reveal" data-category="websites" data-project="academic">
-          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1456513088600-7fd6532c1a58?auto=format&fit=crop&w=900&q=80');">
-            <img class="preview-shot" src="https://images.unsplash.com/photo-1456513088600-7fd6532c1a58?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-purple);">Academic Brand</span>
-            </div>
-            <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: var(--neon-purple);"></div>
-              <div class="mock-bar" style="width: 48%;"></div>
-              <div class="mock-stats">
-                <div class="mock-stat">Quote Form</div><div class="mock-stat">UK / US</div><div class="mock-stat">Plagiarism-Free</div>
-              </div>
-            </div>
-            
-          </div>
-          <div class="project-body">
-            <span class="project-cat" style="color: var(--neon-magenta);">Personal Brand Portfolio</span>
-            <h3>Academic Research &amp; Dissertation Portfolio</h3>
-            <p>Elegant conversion-oriented portfolio built for an academic writer serving UK &amp; US university students—highlighting research papers, dissertations, subject expertise, and direct order consultation.</p>
-            <div class="project-stack">
-              <span>Personal Branding</span>
-              <span>Service Matrix</span>
-              <span>Direct Consultation</span>
-              <span>Clean Typography</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="academic">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- Project 9: Luxury Desert Safari Booking & Currency App -->
-        <article class="project-card scroll-reveal" data-category="apps" data-project="safari">
-          <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1565081188891-72179dbf09c7?auto=format&fit=crop&w=900&q=80');">
-            <img class="preview-shot" src="https://images.unsplash.com/photo-1565081188891-72179dbf09c7?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-amber);">Booking + FX App</span>
-            </div>
-            <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: var(--neon-amber);"></div>
-              <div class="mock-bar" style="width: 48%;"></div>
-              <div class="mock-stats">
-                <div class="mock-stat">AED ↔ USD</div><div class="mock-stat">Trip Calc</div><div class="mock-stat">Admin PIN</div>
-              </div>
-            </div>
-            <div class="live-thumb-strip"><img src="https://images.unsplash.com/photo-1580051859262-017717989ae8?auto=format&fit=crop&w=400&q=70" alt="" loading="lazy"></div>
-          </div>
-          <div class="project-body">
-            <span class="project-cat" style="color: var(--neon-amber);">Custom Booking Web App</span>
-            <h3>Luxury Desert Safari Booking &amp; Currency Platform</h3>
-            <p>Interactive hospitality and tour booking platform featuring real-time package customization, multi-currency price conversion for international tourists, and instant reservation confirmation.</p>
-            <div class="project-stack">
-              <span>Interactive Booking</span>
-              <span>FX Currency Converter</span>
-              <span>Dynamic Pricing</span>
-              <span>GSAP Animations</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="safari">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-
-        <!-- Project: Saadi Motors Live Auction & Showroom -->
-        <article class="project-card scroll-reveal" data-category="apps" data-project="saadi">
-          <div class="browser-preview" style="background-image: url('https://saadimotors.pk/img/site/shop-2.jpg');">
-            <img class="preview-shot" src="https://saadimotors.pk/img/site/shop-2.jpg" alt="" loading="lazy">
-            <div class="browser-top">
-              <div class="b-dots"><i></i><i></i><i></i></div>
-              <span class="b-badge" style="color: var(--neon-cyan);">Auction + Showroom</span>
-            </div>
-            <div class="browser-ui-mock">
-              <div class="mock-bar" style="width: 70%; background: var(--neon-cyan);"></div>
-              <div class="mock-bar" style="width: 48%;"></div>
-              <div class="mock-stats">
-                <div class="mock-stat">Live Bids</div><div class="mock-stat">Admin Login</div><div class="mock-stat">WhatsApp Deal</div>
-              </div>
-            </div>
-            <div class="live-thumb-strip"><img src="https://saadimotors.pk/storage/cars/119/5cac0d38-78c7-474b-8acd-7c88c17298d5-m.webp" alt="" loading="lazy"><img src="https://saadimotors.pk/storage/cars/118/8dbf46c5-9d13-4ea2-8237-ae08a9dd1783-m.webp" alt="" loading="lazy"><img src="https://saadimotors.pk/storage/cars/113/8c9886ab-4023-4e42-88f9-851eec504a9d-m.webp" alt="" loading="lazy"></div>
-          </div>
-          <div class="project-body">
-            <span class="project-cat">Dealer Platform · Attock</span>
-            <h3>Saadi Motors — Live Bidding Showroom</h3>
-            <p>Modern glassmorphic used-car showroom with live auction demo: place bids, countdown timers, masked bid history, admin dashboard for bids &amp; bidders, and WhatsApp-facilitated handover — no vehicle payment on-platform.</p>
-            <div class="project-stack">
-              <span>Live Auction UI</span>
-              <span>Admin Bid Console</span>
-              <span>Firebase-ready</span>
-              <span>WhatsApp CTA</span>
-            </div>
-            <div class="project-actions">
-              <button type="button" class="btn-preview open-modal-btn" data-project="saadi">
-                <i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo
-              </button>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Core Capabilities Section -->
-  <section class="block" id="services" style="padding-top: 20px;">
-    <div class="container">
-      <div class="sec-header scroll-reveal">
-        <span class="sec-tag">// Core Expertise</span>
-        <h2>Four Pillars Built to <span class="text-neon-gradient">Multiply Revenue</span></h2>
-        <p>Every solution is engineered from the ground up around your buyer's journey, business logic, and growth targets.</p>
-      </div>
-
-      <div class="services-grid">
-        <div class="service-card scroll-reveal" style="--card-accent: linear-gradient(90deg, #00f5ff, #3b82f6); --card-border: #00f5ff; --card-glow: rgba(0,245,255,0.22);">
-          <div class="srv-icon" style="color: var(--neon-cyan); box-shadow: 0 0 20px rgba(0,245,255,0.25);">
-            <i class="fa-solid fa-chart-line"></i>
-          </div>
-          <h3>Meta Ads &amp; Lead Acquisition</h3>
-          <p>Data-backed Facebook &amp; Instagram ad campaigns structured for predictable inbound leads, lower CPL, and measurable return on ad spend.</p>
-          <div class="srv-tags">
-            <span>Pixel &amp; CAPI Tracking</span>
-            <span>High-Intent Funnels</span>
-            <span>Retargeting Loops</span>
-            <span>ROAS Scaling</span>
-          </div>
-          <a href="#contact" class="srv-action" style="color: var(--neon-cyan);">
-            Scale Your Ad Funnels <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-
-        <div class="service-card scroll-reveal" style="--card-accent: linear-gradient(90deg, #ff007f, #ffbe0b); --card-border: #ff007f; --card-glow: rgba(255,0,127,0.22);">
-          <div class="srv-icon" style="color: var(--neon-magenta); box-shadow: 0 0 20px rgba(255,0,127,0.25);">
-            <i class="fa-solid fa-wand-magic-sparkles"></i>
-          </div>
-          <h3>Conversion-Engineered Landing Pages</h3>
-          <p>Persuasive, lightning-fast landing pages with fluid animations, clear buyer psychology, instant lead capture, and seamless CRM webhooks.</p>
-          <div class="srv-tags">
-            <span>Sub-Second Speed</span>
-            <span>Mobile-First UI</span>
-            <span>A/B Ready Copy</span>
-            <span>CRM &amp; WhatsApp Sync</span>
-          </div>
-          <a href="#contact" class="srv-action" style="color: var(--neon-magenta);">
-            Build a Winning Page <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-
-        <div class="service-card scroll-reveal" style="--card-accent: linear-gradient(90deg, #8b5cf6, #00f5ff); --card-border: #8b5cf6; --card-glow: rgba(139,92,246,0.25);">
-          <div class="srv-icon" style="color: var(--neon-purple); box-shadow: 0 0 20px rgba(139,92,246,0.28);">
-            <i class="fa-solid fa-laptop-code"></i>
-          </div>
-          <h3>Custom Web &amp; Business Applications</h3>
-          <p>Tailor-made CRMs, client portals, booking platforms, real-time dashboards, and SaaS applications crafted strictly to your operational workflow.</p>
-          <div class="srv-tags">
-            <span>Custom CRMs &amp; Portals</span>
-            <span>Role-Based Access</span>
-            <span>Cloud Database Sync</span>
-            <span>API Integrations</span>
-          </div>
-          <a href="#contact" class="srv-action" style="color: #a78bfa;">
-            Architect Your App <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-
-        <div class="service-card scroll-reveal" style="--card-accent: linear-gradient(90deg, #39ff14, #00f5ff); --card-border: #39ff14; --card-glow: rgba(57,255,20,0.2);">
-          <div class="srv-icon" style="color: var(--neon-lime); box-shadow: 0 0 20px rgba(57,255,20,0.25);">
-            <i class="fa-solid fa-robot"></i>
-          </div>
-          <h3>Tailored AI-Based Solutions</h3>
-          <p>Custom AI lead-qualification assistants, real-time sales copilots, automated customer support agents, and bespoke AI workflows built for your buyers.</p>
-          <div class="srv-tags">
-            <span>24/7 AI Lead Agents</span>
-            <span>Live Audio Copilots</span>
-            <span>Custom LLM Tools</span>
-            <span>Workflow Automation</span>
-          </div>
-          <a href="#contact" class="srv-action" style="color: var(--neon-lime);">
-            Deploy Custom AI <i class="fa-solid fa-arrow-right"></i>
-          </a>
+          <button type="button" data-tab-target="contact" class="btn-neon btn-primary-neon ripple-el">
+            <i class="fa-solid fa-rocket"></i> Commission a Build
+          </button>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- Interactive Funnel & Growth Simulator -->
-  <section class="block" id="simulator" style="padding-top: 20px;">
-    <div class="container">
-      <div class="sec-header scroll-reveal">
-        <span class="sec-tag">// Interactive Growth Estimator</span>
-        <h2>Simulate Your <span class="text-neon-gradient">Funnel &amp; AI Impact</span></h2>
-        <p>Adjust your monthly traffic and solution stack to preview how a custom landing page + Meta Ads + AI workflow transforms conversions.</p>
-      </div>
-
-      <div class="simulator-shell scroll-reveal">
-        <div>
-          <div class="sim-control">
-            <div class="sim-label-row">
-              <span>Monthly Ad Traffic / Visitors</span>
-              <span class="sim-val-badge" id="trafficVal">10,000 Visitors</span>
-            </div>
-            <input type="range" class="neon-slider" id="trafficSlider" min="1000" max="100000" step="1000" value="10000">
-          </div>
-
-          <div class="sim-control">
-            <div class="sim-label-row">
-              <span>Average Customer / Deal Value ($)</span>
-              <span class="sim-val-badge" id="dealVal">$250</span>
-            </div>
-            <input type="range" class="neon-slider" id="dealSlider" min="50" max="5000" step="50" value="250">
-          </div>
-
-          <div class="sim-control" style="margin-bottom: 0;">
-            <div class="sim-label-row">
-              <span>Select Growth Stack</span>
-            </div>
-            <div class="sim-pills" id="stackPills">
-              <button type="button" class="sim-pill" data-mult="1.8">Landing Page Only (1.8x)</button>
-              <button type="button" class="sim-pill active" data-mult="3.2">Meta Ads + Landing Page (3.2x)</button>
-              <button type="button" class="sim-pill" data-mult="4.6">Full Stack + Custom AI Agent (4.6x)</button>
-            </div>
-          </div>
+    <section class="block" id="portfolio" style="padding-top: 12px;">
+      <div class="container">
+        <div class="sec-header">
+          <span class="sec-tag">// Shipped HTML Builds &amp; Case Studies</span>
+          <h2>Featured <span class="text-neon-gradient">Portfolio Systems</span></h2>
+          <p>Filter by category or inspect architecture modals and walkthrough videos for each deployed build.</p>
         </div>
 
-        <div class="sim-results">
-          <div style="font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--neon-cyan); margin-bottom: 14px;">
-            <i class="fa-solid fa-gauge-high"></i> Projected Monthly Output
+        <div class="filter-bar" id="portfolioFilters">
+          <button type="button" class="filter-btn active" data-filter="all">All Builds (10)</button>
+          <button type="button" class="filter-btn" data-filter="apps">Custom Apps &amp; CRM</button>
+          <button type="button" class="filter-btn" data-filter="funnels">Lead Gen &amp; Meta Funnels</button>
+          <button type="button" class="filter-btn" data-filter="ai">AI Solutions</button>
+          <button type="button" class="filter-btn" data-filter="websites">Corporate &amp; Brand Sites</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Project 1 -->
+          <article class="project-card" data-category="apps" data-project="crm">
+            <div class="browser-preview has-video">
+              <div class="browser-top">
+                <div class="b-dots"><i></i><i></i><i></i></div>
+                <span class="b-badge">SaaS / Cloud CRM · Walkthrough</span>
+              </div>
+              <video class="crm-walkthrough-video" src="insurance-leads-crm-walkthrough.mp4" controls playsinline preload="auto" controlslist="nodownload" style="display:block; width:100%; background:#0f172a; border:none;">
+                <source src="insurance-leads-crm-walkthrough.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Custom Enterprise Web App</span>
+              <h3>Hotline BPO &amp; Insurance Leads Cloud CRM</h3>
+              <p>Full-featured multi-role cloud CRM with isolated Admin, Agent, and Buyer logins, per-buyer duplicate phone validation, live campaign cap toggles, US People Search lookup, and automated weekly PKR salary calculation.</p>
+              <div class="project-stack">
+                <span>Single-File HTML5</span><span>Firebase Realtime DB</span><span>Role-Based Access</span><span>Auto Payroll</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-preview open-modal-btn" data-project="crm"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="ai" data-project="aicopilot">
+            <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80');">
+              <img class="preview-shot" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <div class="browser-top"><div class="b-dots"><i></i><i></i><i></i></div><span class="b-badge">AI / Chrome Extension</span></div>
+              <div class="browser-ui-mock">
+                <div class="mock-bar" style="width: 70%; background: #60a5fa;"></div>
+                <div class="mock-bar" style="width: 48%;"></div>
+                <div class="mock-stats"><div class="mock-stat">Live Audio</div><div class="mock-stat">&lt;1s Rebuttal</div><div class="mock-stat">Serverless</div></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">AI-Based Solution</span>
+              <h3>Live AI Call Center Sales Rebuttal Assistant</h3>
+              <p>Serverless browser extension capturing headset &amp; system audio streams in real time to transcribe customer objections and generate instant, high-converting AI sales rebuttals for live agents.</p>
+              <div class="project-stack"><span>Chrome Extension</span><span>Web Audio API</span><span>Real-Time LLM</span><span>Zero Backend</span></div>
+              <div class="project-actions"><button type="button" class="btn-preview open-modal-btn" data-project="aicopilot"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button></div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card" data-category="funnels" data-project="auto">
+            <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80');">
+              <img class="preview-shot" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <div class="browser-top"><div class="b-dots"><i></i><i></i><i></i></div><span class="b-badge">Meta Ads Funnel</span></div>
+              <div class="browser-ui-mock">
+                <div class="mock-bar" style="width: 70%; background: #34d399;"></div>
+                <div class="mock-bar" style="width: 48%;"></div>
+                <div class="mock-stats"><div class="mock-stat">Ringba DNI</div><div class="mock-stat">ZIP Qualifier</div><div class="mock-stat">TCPA Ready</div></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">High-Converting Landing Page</span>
+              <h3>Hotline Auto Insurance Rate Comparison Funnel</h3>
+              <p>US-market multi-step auto insurance quote funnel comparing Allstate, Progressive, Geico, and Nationwide with dynamic ZIP code qualification, Ringba call tracking, and instant webhook lead routing.</p>
+              <div class="project-stack"><span>Conversion UI</span><span>Ringba Call Tags</span><span>Apps Script Webhook</span><span>GitHub Pages</span></div>
+              <div class="project-actions"><button type="button" class="btn-preview open-modal-btn" data-project="auto"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button></div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card" data-category="funnels" data-project="home">
+            <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80');">
+              <img class="preview-shot" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <div class="browser-top"><div class="b-dots"><i></i><i></i><i></i></div><span class="b-badge">Homeowners Funnel</span></div>
+              <div class="browser-ui-mock">
+                <div class="mock-bar" style="width: 70%; background: #fbbf24;"></div>
+                <div class="mock-bar" style="width: 48%;"></div>
+                <div class="mock-stats"><div class="mock-stat">Roof Age Tags</div><div class="mock-stat">Bundle Upsell</div><div class="mock-stat">Click-to-Call</div></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Meta Ads &amp; Lead Capture</span>
+              <h3>US Home Improvement, Roofing &amp; MVA Lead Funnels</h3>
+              <p>Suite of high-intent US landing pages engineered for Meta Ads traffic across Homeowners Insurance, Roofing, HVAC, and Motor Vehicle Accident verticals with automated CRM &amp; call routing.</p>
+              <div class="project-stack"><span>Meta Pixel / CAPI</span><span>Multi-Step Forms</span><span>Instant Lead Sync</span><span>Sub-Second Load</span></div>
+              <div class="project-actions"><button type="button" class="btn-preview open-modal-btn" data-project="home"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button></div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card" data-category="websites" data-project="voxscale">
+            <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80');">
+              <img class="preview-shot" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <div class="browser-top"><div class="b-dots"><i></i><i></i><i></i></div><span class="b-badge">Agency Site</span></div>
+              <div class="browser-ui-mock">
+                <div class="mock-bar" style="width: 70%; background: #60a5fa;"></div>
+                <div class="mock-bar" style="width: 48%;"></div>
+                <div class="mock-stats"><div class="mock-stat">US Lead Gen</div><div class="mock-stat">Call Floor</div><div class="mock-stat">Brand UI</div></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Corporate Agency Website</span>
+              <h3>Voxscale Agency — Performance Marketing Platform</h3>
+              <p>Executive corporate web presence for Voxscale Agency showcasing US digital advertising capabilities, inbound pay-per-call generation, and high-intent buyer acquisition funnels.</p>
+              <div class="project-stack"><span>Modern HTML/CSS</span><span>Interactive UI</span><span>Lead Gen Focus</span><span>Responsive Grid</span></div>
+              <div class="project-actions"><button type="button" class="btn-preview open-modal-btn" data-project="voxscale"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button></div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card" data-category="websites" data-project="telecom">
+            <div class="browser-preview has-video">
+              <div class="browser-top"><div class="b-dots"><i></i><i></i><i></i></div><span class="b-badge">Telecom Platform · Promo</span></div>
+              <video class="crm-walkthrough-video" src="Hotline_Telecom_Portfolio_Promo.mp4" controls playsinline preload="auto" controlslist="nodownload" style="display:block; width:100%; background:#0f172a; border:none;">
+                <source src="Hotline_Telecom_Portfolio_Promo.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Corporate BPO Website</span>
+              <h3>Hotline Telecom &amp; BPO Corporate Website</h3>
+              <p>Enterprise corporate website presenting 10+ years of BPO operations, outbound &amp; inbound campaign infrastructure, compliance standards, and client onboarding workflows.</p>
+              <div class="project-stack"><span>Corporate Identity</span><span>Service Showcase</span><span>Client Onboarding</span><span>Fast Static HTML</span></div>
+              <div class="project-actions"><button type="button" class="btn-preview open-modal-btn" data-project="telecom"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button></div>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project-card" data-category="websites" data-project="realestate">
+            <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80');">
+              <img class="preview-shot" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <div class="browser-top"><div class="b-dots"><i></i><i></i><i></i></div><span class="b-badge">Real Estate Brand</span></div>
+              <div class="browser-ui-mock">
+                <div class="mock-bar" style="width: 70%; background: #fbbf24;"></div>
+                <div class="mock-bar" style="width: 48%;"></div>
+                <div class="mock-stats"><div class="mock-stat">Listings</div><div class="mock-stat">Areas</div><div class="mock-stat">Valuation</div></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Real Estate Brokerage Website</span>
+              <h3>Al-Makkah Property Advisors Web Platform</h3>
+              <p>Trust-driven property brokerage website built for a 40+ year real estate legacy in Mehria Town, Attock—featuring residential plots, houses, commercial land listings, and instant WhatsApp buyer inquiries.</p>
+              <div class="project-stack"><span>Property Listings</span><span>WhatsApp Integration</span><span>Bespoke Branding</span><span>Mobile-First</span></div>
+              <div class="project-actions"><button type="button" class="btn-preview open-modal-btn" data-project="realestate"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button></div>
+            </div>
+          </article>
+
+          <!-- Project 8 -->
+          <article class="project-card" data-category="websites" data-project="academic">
+            <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1456513088600-7fd6532c1a58?auto=format&fit=crop&w=900&q=80');">
+              <img class="preview-shot" src="https://images.unsplash.com/photo-1456513088600-7fd6532c1a58?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <div class="browser-top"><div class="b-dots"><i></i><i></i><i></i></div><span class="b-badge">Academic Brand</span></div>
+              <div class="browser-ui-mock">
+                <div class="mock-bar" style="width: 70%; background: #818cf8;"></div>
+                <div class="mock-bar" style="width: 48%;"></div>
+                <div class="mock-stats"><div class="mock-stat">Quote Form</div><div class="mock-stat">UK / US</div><div class="mock-stat">Plagiarism-Free</div></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Personal Brand Portfolio</span>
+              <h3>Academic Research &amp; Dissertation Portfolio</h3>
+              <p>Elegant conversion-oriented portfolio built for an academic writer serving UK &amp; US university students—highlighting research papers, dissertations, subject expertise, and direct order consultation.</p>
+              <div class="project-stack"><span>Personal Branding</span><span>Service Matrix</span><span>Direct Consultation</span><span>Clean Typography</span></div>
+              <div class="project-actions"><button type="button" class="btn-preview open-modal-btn" data-project="academic"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button></div>
+            </div>
+          </article>
+
+          <!-- Project 9 -->
+          <article class="project-card" data-category="apps" data-project="safari">
+            <div class="browser-preview" style="background-image: url('https://images.unsplash.com/photo-1565081188891-72179dbf09c7?auto=format&fit=crop&w=900&q=80');">
+              <img class="preview-shot" src="https://images.unsplash.com/photo-1565081188891-72179dbf09c7?auto=format&fit=crop&w=900&q=80" alt="" loading="lazy">
+              <div class="browser-top"><div class="b-dots"><i></i><i></i><i></i></div><span class="b-badge">Booking + FX App</span></div>
+              <div class="browser-ui-mock">
+                <div class="mock-bar" style="width: 70%; background: #fbbf24;"></div>
+                <div class="mock-bar" style="width: 48%;"></div>
+                <div class="mock-stats"><div class="mock-stat">AED ↔ USD</div><div class="mock-stat">Trip Calc</div><div class="mock-stat">Admin PIN</div></div>
+              </div>
+              <div class="live-thumb-strip"><img src="https://images.unsplash.com/photo-1580051859262-017717989ae8?auto=format&fit=crop&w=400&q=70" alt="" loading="lazy"></div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Custom Booking Web App</span>
+              <h3>Luxury Desert Safari Booking &amp; Currency Platform</h3>
+              <p>Interactive hospitality and tour booking platform featuring real-time package customization, multi-currency price conversion for international tourists, and instant reservation confirmation.</p>
+              <div class="project-stack"><span>Interactive Booking</span><span>FX Currency Converter</span><span>Dynamic Pricing</span><span>GSAP Animations</span></div>
+              <div class="project-actions"><button type="button" class="btn-preview open-modal-btn" data-project="safari"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button></div>
+            </div>
+          </article>
+
+          <!-- Project 10 -->
+          <article class="project-card" data-category="apps" data-project="saadi">
+            <div class="browser-preview" style="background-image: url('https://saadimotors.pk/img/site/shop-2.jpg');">
+              <img class="preview-shot" src="https://saadimotors.pk/img/site/shop-2.jpg" alt="" loading="lazy">
+              <div class="browser-top"><div class="b-dots"><i></i><i></i><i></i></div><span class="b-badge">Auction + Showroom</span></div>
+              <div class="browser-ui-mock">
+                <div class="mock-bar" style="width: 70%; background: #38bdf8;"></div>
+                <div class="mock-bar" style="width: 48%;"></div>
+                <div class="mock-stats"><div class="mock-stat">Live Bids</div><div class="mock-stat">Admin Login</div><div class="mock-stat">WhatsApp Deal</div></div>
+              </div>
+              <div class="live-thumb-strip">
+                <img src="https://saadimotors.pk/storage/cars/119/5cac0d38-78c7-474b-8acd-7c88c17298d5-m.webp" alt="" loading="lazy">
+                <img src="https://saadimotors.pk/storage/cars/118/8dbf46c5-9d13-4ea2-8237-ae08a9dd1783-m.webp" alt="" loading="lazy">
+                <img src="https://saadimotors.pk/storage/cars/113/8c9886ab-4023-4e42-88f9-851eec504a9d-m.webp" alt="" loading="lazy">
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Dealer Platform · Attock</span>
+              <h3>Saadi Motors — Live Bidding Showroom</h3>
+              <p>Modern glassmorphic used-car showroom with live auction demo: place bids, countdown timers, masked bid history, admin dashboard for bids &amp; bidders, and WhatsApp-facilitated handover.</p>
+              <div class="project-stack"><span>Live Auction UI</span><span>Admin Bid Console</span><span>Firebase-ready</span><span>WhatsApp CTA</span></div>
+              <div class="project-actions"><button type="button" class="btn-preview open-modal-btn" data-project="saadi"><i class="fa-solid fa-eye"></i> Inspect Architecture &amp; Demo</button></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- =========================================================
+       PAGE 3: CAPABILITIES
+  ========================================================= -->
+  <div class="tab-page" id="page-capabilities" role="tabpanel">
+    <div class="page-hero-strip">
+      <div class="container">
+        <div class="page-hero-card">
+          <div>
+            <div class="page-breadcrumb"><i class="fa-solid fa-cubes"></i> Page 03 / Capabilities</div>
+            <h1 style="font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 800;">Engineering, Funnels &amp; AI Systems</h1>
           </div>
-          <div class="sim-res-grid">
-            <div class="sim-box">
-              <span>Qualified Leads</span>
-              <strong id="projLeads" style="color: var(--neon-cyan);">640</strong>
-            </div>
-            <div class="sim-box">
-              <span>Conversion Lift</span>
-              <strong id="projLift" style="color: var(--neon-lime);">+220%</strong>
-            </div>
-            <div class="sim-box" style="grid-column: 1 / -1;">
-              <span>Estimated Pipeline Value (at 20% Close Rate)</span>
-              <strong id="projRev" style="color: var(--neon-magenta); font-size: 2.1rem;">$32,000 / mo</strong>
-            </div>
-          </div>
-          <a href="#contact" class="btn-neon btn-primary-neon ripple-el" style="width: 100%;">
-            Request This Custom Build <i class="fa-solid fa-arrow-right"></i>
-          </a>
+          <button type="button" data-tab-target="simulator" class="btn-neon btn-glass-neon ripple-el">
+            <i class="fa-solid fa-gauge-high"></i> Open Growth Simulator
+          </button>
         </div>
       </div>
     </div>
-  </section>
 
-  <!-- Direct Contact & Project Inquiry Section -->
-  <section class="block" id="contact" style="padding-top: 20px;">
-    <div class="container">
-      <div class="contact-hub scroll-reveal">
-        <div>
-          <span class="sec-tag">// Direct Connection</span>
-          <h2 style="font-size: clamp(2rem, 3.5vw, 2.8rem); font-weight: 900; line-height: 1.12; margin-bottom: 14px;">
-            Ready to Build Something <span class="text-neon-gradient">Unstoppable?</span>
-          </h2>
-          <p style="color: var(--text-muted); font-size: 1rem;">
-            Reach out directly via phone, WhatsApp, or email—or send your project requirements using the quick brief form.
-          </p>
-
-          <div class="direct-cards">
-            <div class="direct-card">
-              <div class="direct-left">
-                <div class="direct-icon" style="background: rgba(0, 245, 255, 0.14); color: var(--neon-cyan);">
-                  <i class="fa-solid fa-phone"></i>
-                </div>
-                <div>
-                  <small style="display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted);">Phone &amp; WhatsApp</small>
-                  <a href="tel:03215974749" class="mono-font" style="font-size: 1.08rem; font-weight: 700; color: #fff; text-decoration: none;">03215974749</a>
-                </div>
-              </div>
-              <button type="button" class="copy-btn" data-copy="03215974749">Copy</button>
-            </div>
-
-            <div class="direct-card">
-              <div class="direct-left">
-                <div class="direct-icon" style="background: rgba(255, 0, 127, 0.14); color: var(--neon-magenta);">
-                  <i class="fa-solid fa-envelope"></i>
-                </div>
-                <div>
-                  <small style="display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted);">Direct Email</small>
-                  <a href="mailto:sheheryarsajid9@gmail.com" style="font-size: 0.98rem; font-weight: 700; color: #fff; text-decoration: none; word-break: break-all;">sheheryarsajid9@gmail.com</a>
-                </div>
-              </div>
-              <button type="button" class="copy-btn" data-copy="sheheryarsajid9@gmail.com">Copy</button>
-            </div>
-
-            <a href="https://wa.me/923215974749?text=Hi%20Sheheryar%2C%20I%20visited%20your%20portfolio%20and%20want%20to%20discuss%20a%20custom%20solution." target="_blank" class="btn-neon btn-whatsapp-neon ripple-el" style="width: 100%; margin-top: 6px;">
-              <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> Message on WhatsApp Now
-            </a>
-          </div>
+    <section class="block" id="services" style="padding-top: 12px;">
+      <div class="container">
+        <div class="sec-header">
+          <span class="sec-tag">// Core Expertise</span>
+          <h2>Four Pillars Built to <span class="text-neon-gradient">Multiply Revenue</span></h2>
+          <p>Every solution is engineered from the ground up around your buyer's journey, business logic, and growth targets.</p>
         </div>
 
-        <!-- Project Brief Form -->
-        <div>
-          <form class="lead-form" id="projectBriefForm">
-            <div class="field-group">
-              <label for="clientName">Your Name *</label>
-              <input type="text" id="clientName" required placeholder="Enter your full name">
-            </div>
-            <div class="field-group">
-              <label for="clientContact">Your Phone / Email *</label>
-              <input type="text" id="clientContact" required placeholder="Phone or email address">
-            </div>
-            <div class="field-group full">
-              <label for="serviceType">What Do You Need Built? *</label>
-              <select id="serviceType" required>
-                <option value="Meta Ads + High-Converting Landing Page">Meta Ads + High-Converting Landing Page</option>
-                <option value="Custom Web / Business Application / CRM">Custom Web / Business Application / CRM</option>
-                <option value="AI-Based Solution / Custom AI Agent">AI-Based Solution / Custom AI Agent</option>
-                <option value="Corporate / Brand / E-Commerce Website">Corporate / Brand / E-Commerce Website</option>
-              </select>
-            </div>
-            <div class="field-group full">
-              <label for="projectDetails">Buyer Requirements &amp; Goals *</label>
-              <textarea id="projectDetails" rows="4" required placeholder="Describe your business, target audience, or custom software/AI requirements..."></textarea>
-            </div>
-            <div class="full" style="display: flex; flex-wrap: wrap; gap: 12px;">
-              <button type="submit" class="btn-neon btn-primary-neon ripple-el" style="flex: 1;">
-                <i class="fa-brands fa-whatsapp"></i> Send Brief via WhatsApp
-              </button>
-              <button type="button" id="sendEmailBriefBtn" class="btn-neon btn-glass-neon ripple-el">
-                <i class="fa-solid fa-paper-plane"></i> Send via Email
-              </button>
-            </div>
-          </form>
+        <div class="services-grid">
+          <div class="service-card" style="--card-accent: #2563eb;">
+            <div class="srv-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Meta Ads &amp; Lead Acquisition</h3>
+            <p>Data-backed Facebook &amp; Instagram ad campaigns structured for predictable inbound leads, lower CPL, and measurable return on ad spend.</p>
+            <div class="srv-tags"><span>Pixel &amp; CAPI Tracking</span><span>High-Intent Funnels</span><span>Retargeting Loops</span><span>ROAS Scaling</span></div>
+            <button type="button" data-tab-target="contact" class="srv-action">Scale Your Ad Funnels <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+
+          <div class="service-card" style="--card-accent: #0f172a;">
+            <div class="srv-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3>Conversion-Engineered Landing Pages</h3>
+            <p>Persuasive, lightning-fast landing pages with fluid animations, clear buyer psychology, instant lead capture, and seamless CRM webhooks.</p>
+            <div class="srv-tags"><span>Sub-Second Speed</span><span>Mobile-First UI</span><span>A/B Ready Copy</span><span>CRM &amp; WhatsApp Sync</span></div>
+            <button type="button" data-tab-target="contact" class="srv-action">Build a Winning Page <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+
+          <div class="service-card" style="--card-accent: #4f46e5;">
+            <div class="srv-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Custom Web &amp; Business Applications</h3>
+            <p>Tailor-made CRMs, client portals, booking platforms, real-time dashboards, and SaaS applications crafted strictly to your operational workflow.</p>
+            <div class="srv-tags"><span>Custom CRMs &amp; Portals</span><span>Role-Based Access</span><span>Cloud Database Sync</span><span>API Integrations</span></div>
+            <button type="button" data-tab-target="contact" class="srv-action">Architect Your App <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+
+          <div class="service-card" style="--card-accent: #059669;">
+            <div class="srv-icon"><i class="fa-solid fa-robot"></i></div>
+            <h3>Tailored AI-Based Solutions</h3>
+            <p>Custom AI lead-qualification assistants, real-time sales copilots, automated customer support agents, and bespoke AI workflows built for your buyers.</p>
+            <div class="srv-tags"><span>24/7 AI Lead Agents</span><span>Live Audio Copilots</span><span>Custom LLM Tools</span><span>Workflow Automation</span></div>
+            <button type="button" data-tab-target="contact" class="srv-action">Deploy Custom AI <i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- =========================================================
+       PAGE 4: GROWTH SIMULATOR
+  ========================================================= -->
+  <div class="tab-page" id="page-simulator" role="tabpanel">
+    <div class="page-hero-strip">
+      <div class="container">
+        <div class="page-hero-card">
+          <div>
+            <div class="page-breadcrumb"><i class="fa-solid fa-gauge-high"></i> Page 04 / Growth Simulator</div>
+            <h1 style="font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 800;">Interactive Funnel &amp; ROI Estimator</h1>
+          </div>
+          <button type="button" data-tab-target="portfolio" class="btn-neon btn-glass-neon ripple-el">
+            <i class="fa-solid fa-layer-group"></i> View Case Studies
+          </button>
         </div>
       </div>
     </div>
-  </section>
+
+    <section class="block" id="simulator" style="padding-top: 12px;">
+      <div class="container">
+        <div class="sec-header">
+          <span class="sec-tag">// Interactive Growth Estimator</span>
+          <h2>Simulate Your <span class="text-neon-gradient">Funnel &amp; AI Impact</span></h2>
+          <p>Adjust your monthly traffic and solution stack to preview how a custom landing page + Meta Ads + AI workflow transforms conversions.</p>
+        </div>
+
+        <div class="simulator-shell">
+          <div>
+            <div class="sim-control">
+              <div class="sim-label-row">
+                <span>Monthly Ad Traffic / Visitors</span>
+                <span class="sim-val-badge" id="trafficVal">10,000 Visitors</span>
+              </div>
+              <input type="range" class="neon-slider" id="trafficSlider" min="1000" max="100000" step="1000" value="10000">
+            </div>
+
+            <div class="sim-control">
+              <div class="sim-label-row">
+                <span>Average Customer / Deal Value ($)</span>
+                <span class="sim-val-badge" id="dealVal">$250</span>
+              </div>
+              <input type="range" class="neon-slider" id="dealSlider" min="50" max="5000" step="50" value="250">
+            </div>
+
+            <div class="sim-control" style="margin-bottom: 0;">
+              <div class="sim-label-row"><span>Select Growth Stack</span></div>
+              <div class="sim-pills" id="stackPills">
+                <button type="button" class="sim-pill" data-mult="1.8">Landing Page Only (1.8x)</button>
+                <button type="button" class="sim-pill active" data-mult="3.2">Meta Ads + Landing Page (3.2x)</button>
+                <button type="button" class="sim-pill" data-mult="4.6">Full Stack + Custom AI Agent (4.6x)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="sim-results">
+            <div style="font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #93c5fd; margin-bottom: 14px;">
+              <i class="fa-solid fa-gauge-high"></i> Projected Monthly Output
+            </div>
+            <div class="sim-res-grid">
+              <div class="sim-box"><span>Qualified Leads</span><strong id="projLeads">640</strong></div>
+              <div class="sim-box"><span>Conversion Lift</span><strong id="projLift">+220%</strong></div>
+              <div class="sim-box" style="grid-column: 1 / -1;">
+                <span>Estimated Pipeline Value (at 20% Close Rate)</span>
+                <strong id="projRev" style="font-size: 2rem;">$32,000 / mo</strong>
+              </div>
+            </div>
+            <button type="button" data-tab-target="contact" class="btn-neon btn-primary-neon ripple-el" style="width: 100%;">
+              Request This Custom Build <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- =========================================================
+       PAGE 5: DIRECT CONTACT
+  ========================================================= -->
+  <div class="tab-page" id="page-contact" role="tabpanel">
+    <div class="page-hero-strip">
+      <div class="container">
+        <div class="page-hero-card">
+          <div>
+            <div class="page-breadcrumb"><i class="fa-solid fa-paper-plane"></i> Page 05 / Direct Contact</div>
+            <h1 style="font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 800;">Start Your Project Brief</h1>
+          </div>
+          <button type="button" data-tab-target="overview" class="btn-neon btn-glass-neon ripple-el">
+            <i class="fa-solid fa-sparkles"></i> Back to Overview
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <section class="block" id="contact" style="padding-top: 12px;">
+      <div class="container">
+        <div class="contact-hub">
+          <div>
+            <span class="sec-tag">// Direct Connection</span>
+            <h2 style="font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 800; line-height: 1.14; margin-bottom: 14px;">
+              Ready to Build Something <span class="text-neon-gradient">Unstoppable?</span>
+            </h2>
+            <p style="color: var(--text-muted); font-size: 0.98rem;">
+              Reach out directly via phone, WhatsApp, or email—or send your project requirements using the quick brief form.
+            </p>
+
+            <div class="direct-cards">
+              <div class="direct-card">
+                <div class="direct-left">
+                  <div class="direct-icon"><i class="fa-solid fa-phone"></i></div>
+                  <div>
+                    <small style="display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-subtle);">Phone &amp; WhatsApp</small>
+                    <a href="tel:03215974749" class="mono-font" style="font-size: 1.04rem; font-weight: 700; text-decoration: none;">03215974749</a>
+                  </div>
+                </div>
+                <button type="button" class="copy-btn" data-copy="03215974749">Copy</button>
+              </div>
+
+              <div class="direct-card">
+                <div class="direct-left">
+                  <div class="direct-icon"><i class="fa-solid fa-envelope"></i></div>
+                  <div>
+                    <small style="display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-subtle);">Direct Email</small>
+                    <a href="mailto:sheheryarsajid9@gmail.com" style="font-size: 0.96rem; font-weight: 700; text-decoration: none; word-break: break-all;">sheheryarsajid9@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" class="copy-btn" data-copy="sheheryarsajid9@gmail.com">Copy</button>
+              </div>
+
+              <a href="https://wa.me/923215974749?text=Hi%20Sheheryar%2C%20I%20visited%20your%20portfolio%20and%20want%20to%20discuss%20a%20custom%20solution." target="_blank" class="btn-neon btn-whatsapp-neon ripple-el" style="width: 100%; margin-top: 6px;">
+                <i class="fa-brands fa-whatsapp" style="font-size: 1.15rem;"></i> Message on WhatsApp Now
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <form class="lead-form" id="projectBriefForm">
+              <div class="field-group">
+                <label for="clientName">Your Name *</label>
+                <input type="text" id="clientName" required placeholder="Enter your full name">
+              </div>
+              <div class="field-group">
+                <label for="clientContact">Your Phone / Email *</label>
+                <input type="text" id="clientContact" required placeholder="Phone or email address">
+              </div>
+              <div class="field-group full">
+                <label for="serviceType">What Do You Need Built? *</label>
+                <select id="serviceType" required>
+                  <option value="Meta Ads + High-Converting Landing Page">Meta Ads + High-Converting Landing Page</option>
+                  <option value="Custom Web / Business Application / CRM">Custom Web / Business Application / CRM</option>
+                  <option value="AI-Based Solution / Custom AI Agent">AI-Based Solution / Custom AI Agent</option>
+                  <option value="Corporate / Brand / E-Commerce Website">Corporate / Brand / E-Commerce Website</option>
+                </select>
+              </div>
+              <div class="field-group full">
+                <label for="projectDetails">Buyer Requirements &amp; Goals *</label>
+                <textarea id="projectDetails" rows="4" required placeholder="Describe your business, target audience, or custom software/AI requirements..."></textarea>
+              </div>
+              <div class="full" style="display: flex; flex-wrap: wrap; gap: 12px;">
+                <button type="submit" class="btn-neon btn-primary-neon ripple-el" style="flex: 1;">
+                  <i class="fa-brands fa-whatsapp"></i> Send Brief via WhatsApp
+                </button>
+                <button type="button" id="sendEmailBriefBtn" class="btn-neon btn-glass-neon ripple-el">
+                  <i class="fa-solid fa-paper-plane"></i> Send via Email
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
 
   <!-- Footer -->
   <footer>
     <div class="container footer-inner">
       <div class="brand-logo">
-        <div class="brand-badge">LG</div>
+        <div class="brand-badge"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><rect x="9" y="11" width="9" height="9" rx="2.5" fill="#fff" opacity=".55"/><rect x="9" y="22" width="9" height="9" rx="2.5" fill="#fff"/><rect x="20" y="22" width="9" height="9" rx="2.5" fill="#fff" opacity=".8"/><path d="M20.5 19.5 25 15" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round"/><rect x="24" y="7" width="9" height="9" rx="2.5" fill="#34d399"/></svg></div>
         <div class="brand-text">
           <strong>LAUNCHGRID</strong>
           <span>Web Dev • Meta Ads • Custom Apps • AI</span>
@@ -2017,36 +2087,36 @@
       </div>
 
       <div style="display: flex; flex-wrap: wrap; gap: 20px; font-size: 0.9rem; color: var(--text-muted);">
-        <a href="tel:03215974749" style="color: var(--neon-cyan); text-decoration: none; font-weight: 600;">
-          <i class="fa-solid fa-phone"></i> 03215974749
-        </a>
-        <a href="mailto:sheheryarsajid9@gmail.com" style="color: var(--neon-magenta); text-decoration: none; font-weight: 600;">
-          <i class="fa-solid fa-envelope"></i> sheheryarsajid9@gmail.com
-        </a>
+        <a href="tel:03215974749" style="text-decoration: none; font-weight: 600;"><i class="fa-solid fa-phone" style="color: #2563eb;"></i> 03215974749</a>
+        <a href="mailto:sheheryarsajid9@gmail.com" style="text-decoration: none; font-weight: 600;"><i class="fa-solid fa-envelope" style="color: #2563eb;"></i> sheheryarsajid9@gmail.com</a>
       </div>
 
-      <div style="font-size: 0.85rem; color: var(--text-muted);">
+      <div style="font-size: 0.85rem; color: var(--text-subtle);">
         &copy; 2026 LaunchGrid. Crafted for High-Growth Businesses.
       </div>
     </div>
   </footer>
 
+  <!-- Mobile Bottom Tab Bar -->
+  <nav class="mobile-tab-bar" aria-label="Mobile Navigation">
+    <button type="button" class="mobile-tab-btn active" data-tab-target="overview"><i class="fa-solid fa-sparkles"></i><span>Home</span></button>
+    <button type="button" class="mobile-tab-btn" data-tab-target="portfolio"><i class="fa-solid fa-layer-group"></i><span>Builds</span></button>
+    <button type="button" class="mobile-tab-btn" data-tab-target="capabilities"><i class="fa-solid fa-cubes"></i><span>Skills</span></button>
+    <button type="button" class="mobile-tab-btn" data-tab-target="simulator"><i class="fa-solid fa-gauge-high"></i><span>ROI</span></button>
+    <button type="button" class="mobile-tab-btn" data-tab-target="contact"><i class="fa-solid fa-paper-plane"></i><span>Contact</span></button>
+  </nav>
+
   <!-- Interactive Case Study Inspector Modal -->
   <div class="modal-backdrop" id="projectModal">
     <div class="modal-box">
-      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
       <span class="sec-tag" id="modalTag" style="margin-bottom: 10px;">// CASE STUDY ARCHITECTURE</span>
-      <h2 id="modalTitle" style="font-size: 1.9rem; font-weight: 900; margin-bottom: 10px;">Project Title</h2>
+      <h2 id="modalTitle" style="font-size: 1.85rem; font-weight: 800; margin-bottom: 10px;">Project Title</h2>
       <p id="modalDesc" style="color: var(--text-muted); font-size: 0.98rem;"></p>
-
       <div class="modal-demo-frame">
         <div class="modal-kpis" id="modalKpis"></div>
-        <div style="font-family: 'JetBrains Mono', monospace; font-size: 0.82rem; color: #cbd5e1; line-height: 1.75;" id="modalFeatures"></div>
+        <div style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.92rem; color: #334155; line-height: 1.8;" id="modalFeatures"></div>
       </div>
-
       <div style="display: flex; flex-wrap: wrap; gap: 12px;">
         <a id="modalWhatsappBtn" href="#" target="_blank" class="btn-neon btn-primary-neon ripple-el" style="flex: 1;">
           <i class="fa-brands fa-whatsapp"></i> Build a Similar Solution for My Business
@@ -2062,199 +2132,141 @@
   </a>
 
   <script>
-    /* =========================================================
-       1. PORTFOLIO CASE STUDY INSPECTOR DATA & FILTERING
-    ========================================================= */
+    /* MULTI-PAGE TAB SWITCHER */
+    const validTabs = ['overview', 'portfolio', 'capabilities', 'simulator', 'contact'];
+    function switchTab(tabName, updateHash = true) {
+      const target = validTabs.includes(tabName) ? tabName : 'overview';
+      document.querySelectorAll('.tab-page').forEach(page => {
+        page.classList.toggle('active', page.id === 'page-' + target);
+      });
+      document.querySelectorAll('.nav-tab-btn, .mobile-tab-btn').forEach(btn => {
+        const isActive = btn.dataset.tabTarget === target;
+        btn.classList.toggle('active', isActive);
+        if (btn.hasAttribute('aria-selected')) {
+          btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        }
+      });
+      if (updateHash) {
+        history.replaceState(null, '', '#' + target);
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      if (typeof ScrollTrigger !== 'undefined') {
+        setTimeout(() => ScrollTrigger.refresh(), 120);
+      }
+    }
+
+    document.querySelectorAll('[data-tab-target]').forEach(el => {
+      el.addEventListener('click', (e) => {
+        if (el.tagName === 'A') e.preventDefault();
+        switchTab(el.dataset.tabTarget);
+      });
+    });
+
+    window.addEventListener('hashchange', () => {
+      const h = location.hash.replace('#', '');
+      if (validTabs.includes(h)) switchTab(h, false);
+    });
+
+    const initialHash = location.hash.replace('#', '');
+    if (validTabs.includes(initialHash)) {
+      switchTab(initialHash, false);
+    }
+
+    /* PORTFOLIO CASE STUDY INSPECTOR DATA & FILTERING */
     const projectDetailsData = {
       saadi: {
         tag: "// DEALER AUCTION + SHOWROOM · ATTOCK",
         title: "Saadi Motors — Live Bidding Showroom",
         desc: "Full dealer experience for Saadi Motors on Kamra Road, Attock: glassmorphic inventory, live auction cards with high-bid and countdown, bid modal with quick-add amounts, masked bid history, and an admin login to review every bid, bidder, and car status.",
-        kpis: [
-          { label: "Core Loop", value: "Bid → Admin → WhatsApp" },
-          { label: "Demo Auth", value: "Admin Panel" },
-          { label: "Payments", value: "Off-platform" }
-        ],
-        features: `
-          <div><strong style="color: var(--neon-cyan);">✓ Live Auction Grid:</strong> Eight real showroom cars with starting bids, current high, countdown, and Place Bid CTAs.</div>
-          <div><strong style="color: var(--neon-magenta);">✓ Bid Modal + History:</strong> Name, WhatsApp, amount validation, +10k/+20k/+30k/+50k quick adds, and recent bids table with masked names.</div>
-          <div><strong style="color: var(--neon-amber);">✓ Admin Console:</strong> Login (demo credentials), stats, bids feed, unique bidders, per-car high bid — clear local demo data anytime.</div>
-          <div><strong style="color: var(--neon-lime);">✓ Sale Philosophy:</strong> Platform never holds vehicle funds; showroom closes the deal on WhatsApp after the auction ends.</div>
-        `
+        kpis: [{ label: "Core Loop", value: "Bid → Admin → WhatsApp" }, { label: "Demo Auth", value: "Admin Panel" }, { label: "Payments", value: "Off-platform" }],
+        features: `<div><strong>✓ Live Auction Grid:</strong> Eight real showroom cars with starting bids, current high, countdown, and Place Bid CTAs.</div><div><strong>✓ Bid Modal + History:</strong> Name, WhatsApp, amount validation, +10k/+20k/+30k/+50k quick adds, and recent bids table with masked names.</div><div><strong>✓ Admin Console:</strong> Login (demo credentials), stats, bids feed, unique bidders, per-car high bid — clear local demo data anytime.</div>`
       },
       crm: {
         tag: "// SAAS & ENTERPRISE CLOUD CRM",
         title: "Hotline BPO & Insurance Leads Cloud CRM",
         desc: "Single-file HTML5 cloud web application powered by Firebase Realtime Database with persistent login sessions, strict Role-Based Access Control (RBAC), and real-time multi-device synchronization.",
-        kpis: [
-          { label: "Access Control", value: "3 Isolated Roles" },
-          { label: "Lead Protection", value: "Per-Buyer Dedup" },
-          { label: "Payroll Engine", value: "Automated PKR" }
-        ],
-        features: `
-          <div><strong style="color: var(--neon-cyan);">✓ Admin Command Center:</strong> Live campaign pause/active toggles, daily buyer caps, revenue analytics, and agent performance tracking.</div>
-          <div><strong style="color: var(--neon-magenta);">✓ Agent Portal:</strong> Streamlined prospect intake forms, integrated US People Search lookup, and hidden revenue/cloud indicators for data confidentiality.</div>
-          <div><strong style="color: var(--neon-lime);">✓ Buyer Isolation:</strong> Each buyer logs into an isolated portal displaying only their assigned leads and real-time delivery counts.</div>
-        `
+        kpis: [{ label: "Access Control", value: "3 Isolated Roles" }, { label: "Lead Protection", value: "Per-Buyer Dedup" }, { label: "Payroll Engine", value: "Automated PKR" }],
+        features: `<div><strong>✓ Admin Command Center:</strong> Live campaign pause/active toggles, daily buyer caps, revenue analytics, and agent performance tracking.</div><div><strong>✓ Agent Portal:</strong> Streamlined prospect intake forms, integrated US People Search lookup, and hidden revenue/cloud indicators.</div><div><strong>✓ Buyer Isolation:</strong> Each buyer logs into an isolated portal displaying only their assigned leads and real-time delivery counts.</div>`
       },
       aicopilot: {
         tag: "// REAL-TIME AI AUDIO EXTENSION",
         title: "Live AI Call Center Sales Rebuttal Assistant",
         desc: "Lightweight, serverless Google Chrome extension built for outbound cold calling teams—capturing live USB/Aux headset audio and generating instant AI sales rebuttals on screen.",
-        kpis: [
-          { label: "Architecture", value: "100% Serverless" },
-          { label: "Audio Capture", value: "Dual Mic + System" },
-          { label: "Response Speed", value: "Real-Time Captions" }
-        ],
-        features: `
-          <div><strong style="color: var(--neon-lime);">✓ Live Speech Recognition:</strong> Captures customer objections and agent audio simultaneously without heavy backend servers.</div>
-          <div><strong style="color: var(--neon-cyan);">✓ Instant AI Rebuttals:</strong> Surfaces persuasive, campaign-specific rebuttal prompts in real time to boost transfer and close rates.</div>
-          <div><strong style="color: var(--neon-magenta);">✓ Zero Infrastructure Overhead:</strong> Runs directly inside the agent's browser alongside VICIdial or web dialers.</div>
-        `
+        kpis: [{ label: "Architecture", value: "100% Serverless" }, { label: "Audio Capture", value: "Dual Mic + System" }, { label: "Response Speed", value: "Real-Time Captions" }],
+        features: `<div><strong>✓ Live Speech Recognition:</strong> Captures customer objections and agent audio simultaneously without heavy backend servers.</div><div><strong>✓ Instant AI Rebuttals:</strong> Surfaces persuasive, campaign-specific rebuttal prompts in real time.</div>`
       },
       auto: {
         tag: "// US PAY-PER-CALL & LEAD GEN FUNNEL",
         title: "Hotline Auto Insurance Rate Comparison Funnel",
-        desc: "Customer-facing US auto insurance landing page hosted on GitHub Pages, engineered for high-intent Meta Ads and paid traffic with zero visible developer controls.",
-        kpis: [
-          { label: "Carrier Matrix", value: "4 Top US Brands" },
-          { label: "Call Attribution", value: "Ringba Tags" },
-          { label: "Data Pipeline", value: "Instant Webhook" }
-        ],
-        features: `
-          <div><strong style="color: var(--neon-magenta);">✓ Compliant Rate Comparison:</strong> Compares potential savings ("up to") across Allstate, Progressive, Geico, and Nationwide.</div>
-          <div><strong style="color: var(--neon-cyan);">✓ Dynamic ZIP Qualification:</strong> Interactive multi-step flow filters drivers by state, vehicle count, and coverage status.</div>
-          <div><strong style="color: var(--neon-lime);">✓ Dual Call &amp; Form Capture:</strong> Wired directly to Ringba dynamic phone numbers and Google Apps Script webhooks.</div>
-        `
+        desc: "Customer-facing US auto insurance landing page hosted on GitHub Pages, engineered for high-intent Meta Ads and paid traffic.",
+        kpis: [{ label: "Carrier Matrix", value: "4 Top US Brands" }, { label: "Call Attribution", value: "Ringba Tags" }, { label: "Data Pipeline", value: "Instant Webhook" }],
+        features: `<div><strong>✓ Compliant Rate Comparison:</strong> Compares potential savings across Allstate, Progressive, Geico, and Nationwide.</div><div><strong>✓ Dynamic ZIP Qualification:</strong> Interactive multi-step flow filters drivers by state and coverage.</div>`
       },
       home: {
         tag: "// MULTI-VERTICAL META ADS FUNNELS",
         title: "US Home Improvement, Roofing, HVAC & MVA Funnels",
-        desc: "High-converting lead generation landing pages engineered specifically for Meta Ads traffic in Homeowners Insurance, Roofing/HVAC, and Motor Vehicle Accident verticals.",
-        kpis: [
-          { label: "Page Speed", value: "Sub-Second Load" },
-          { label: "Tracking", value: "Meta Pixel + CAPI" },
-          { label: "Lead Delivery", value: "Real-Time CRM" }
-        ],
-        features: `
-          <div><strong style="color: #a78bfa;">✓ Frictionless Mobile UX:</strong> Thumb-friendly multi-step qualification cards designed to maximize Meta Ads mobile click-to-lead conversion.</div>
-          <div><strong style="color: var(--neon-cyan);">✓ Automated Lead Routing:</strong> Instant JSON webhook dispatch to buyer CRMs and call center dialers.</div>
-          <div><strong style="color: var(--neon-magenta);">✓ High-Intent Filtering:</strong> Pre-screens homeowners, storm damage/roofing upgrades, and injury eligibility before submission.</div>
-        `
+        desc: "High-converting lead generation landing pages engineered specifically for Meta Ads traffic.",
+        kpis: [{ label: "Page Speed", value: "Sub-Second Load" }, { label: "Tracking", value: "Meta Pixel + CAPI" }, { label: "Lead Delivery", value: "Real-Time CRM" }],
+        features: `<div><strong>✓ Frictionless Mobile UX:</strong> Thumb-friendly multi-step qualification cards.</div><div><strong>✓ Automated Lead Routing:</strong> Instant JSON webhook dispatch to buyer CRMs.</div>`
       },
       voxscale: {
         tag: "// DIGITAL MARKETING AGENCY PLATFORM",
         title: "Voxscale Agency — Performance Marketing Website",
-        desc: "Corporate agency website built for Voxscale Agency to showcase US-market digital advertising campaigns, inbound call generation, and scalable lead acquisition systems.",
-        kpis: [
-          { label: "Target Market", value: "US Advertisers" },
-          { label: "Core Focus", value: "Inbound & Forms" },
-          { label: "Design System", value: "Executive UI" }
-        ],
-        features: `
-          <div><strong style="color: var(--neon-cyan);">✓ High-Trust Positioning:</strong> Clear articulation of pay-per-call, Meta Ads scaling, and exclusive lead form generation.</div>
-          <div><strong style="color: var(--neon-magenta);">✓ Interactive Service Breakdown:</strong> Highlights vertical expertise across Home Improvement, Legal/MVA, and Insurance.</div>
-          <div><strong style="color: var(--neon-lime);">✓ Direct Partner Onboarding:</strong> Streamlined advertiser inquiry workflow for rapid campaign launches.</div>
-        `
+        desc: "Corporate agency website built for Voxscale Agency to showcase US-market digital advertising campaigns.",
+        kpis: [{ label: "Target Market", value: "US Advertisers" }, { label: "Core Focus", value: "Inbound & Forms" }, { label: "Design System", value: "Executive UI" }],
+        features: `<div><strong>✓ High-Trust Positioning:</strong> Clear articulation of pay-per-call and Meta Ads scaling.</div>`
       },
       telecom: {
         tag: "// ENTERPRISE BPO & TELECOM WEBSITE",
         title: "Hotline Telecom & BPO Corporate Website",
-        desc: "Official corporate web presence highlighting 10+ years of BPO excellence, outbound/inbound campaign infrastructure, quality assurance, and US client partnerships.",
-        kpis: [
-          { label: "Track Record", value: "10+ Years Ops" },
-          { label: "Campaigns", value: "Insurance & Solar" },
-          { label: "Hosting", value: "Static Edge HTML" }
-        ],
-        features: `
-          <div><strong style="color: #60a5fa;">✓ Operational Credibility:</strong> Showcases dedicated call floor capabilities, VICIdial infrastructure, and compliance monitoring.</div>
-          <div><strong style="color: var(--neon-cyan);">✓ Campaign Verticals:</strong> Detailed overviews of Auto Insurance, Homeowners, Final Expense, Medicare, and Mortgage campaigns.</div>
-          <div><strong style="color: var(--neon-lime);">✓ Fast Static Architecture:</strong> Built as a lightweight, zero-maintenance HTML platform with instant global load times.</div>
-        `
+        desc: "Official corporate web presence highlighting 10+ years of BPO excellence.",
+        kpis: [{ label: "Track Record", value: "10+ Years Ops" }, { label: "Campaigns", value: "Insurance & Solar" }, { label: "Hosting", value: "Static Edge HTML" }],
+        features: `<div><strong>✓ Operational Credibility:</strong> Dedicated call floor capabilities and compliance monitoring.</div>`
       },
       realestate: {
         tag: "// REAL ESTATE BROKERAGE WEB PLATFORM",
         title: "Al-Makkah Property Advisors Web Portal",
-        desc: "Custom real estate website built for a 40+ year property advisory business in Mehria Town, Attock—connecting local and overseas buyers with verified plots, houses, and land.",
-        kpis: [
-          { label: "Brand Heritage", value: "40+ Years Trust" },
-          { label: "Inventory", value: "Houses, Plots, Land" },
-          { label: "Lead Capture", value: "1-Tap WhatsApp" }
-        ],
-        features: `
-          <div><strong style="color: var(--neon-amber);">✓ Property Showcase:</strong> Organized residential and commercial inventory across Mehria Town and District Attock.</div>
-          <div><strong style="color: var(--neon-cyan);">✓ Overseas Investor Friendly:</strong> Clear location highlights, investment guidance, and direct consultation scheduling.</div>
-          <div><strong style="color: var(--neon-lime);">✓ Instant Inquiry Routing:</strong> Direct phone and WhatsApp buttons pre-filled with property details.</div>
-        `
+        desc: "Custom real estate website built for a 40+ year property advisory business in Mehria Town, Attock.",
+        kpis: [{ label: "Brand Heritage", value: "40+ Years Trust" }, { label: "Inventory", value: "Houses, Plots, Land" }, { label: "Lead Capture", value: "1-Tap WhatsApp" }],
+        features: `<div><strong>✓ Property Showcase:</strong> Organized residential and commercial inventory in Attock.</div>`
       },
       academic: {
         tag: "// PERSONAL BRAND & SERVICE PORTFOLIO",
         title: "Academic Research & Dissertation Portfolio",
-        desc: "Bespoke portfolio website created for an academic writer with 5+ years of experience serving university students in the UK and US.",
-        kpis: [
-          { label: "Client Base", value: "UK & US Students" },
-          { label: "Experience", value: "5+ Years Proven" },
-          { label: "Conversion", value: "Direct Order Brief" }
-        ],
-        features: `
-          <div><strong style="color: var(--neon-magenta);">✓ Academic Service Matrix:</strong> Highlights dissertations, research papers, literature reviews, and statistical analysis.</div>
-          <div><strong style="color: var(--neon-cyan);">✓ Plagiarism-Free Assurance:</strong> Emphasizes rigorous academic standards, referencing styles (APA, Harvard, MLA), and confidentiality.</div>
-          <div><strong style="color: var(--neon-amber);">✓ Fast Quote Workflow:</strong> Enables students to submit deadlines and word counts directly for rapid pricing.</div>
-        `
+        desc: "Bespoke portfolio website created for an academic writer serving UK & US university students.",
+        kpis: [{ label: "Client Base", value: "UK & US Students" }, { label: "Experience", value: "5+ Years Proven" }, { label: "Conversion", value: "Direct Order Brief" }],
+        features: `<div><strong>✓ Academic Service Matrix:</strong> Dissertations, research papers, and literature reviews.</div>`
       },
       safari: {
         tag: "// HOSPITALITY BOOKING & FX WEB APP",
         title: "Luxury Desert Safari Booking & Currency Platform",
-        desc: "Interactive tourism and booking web application featuring dynamic package selection, live multi-currency conversion, and instant reservation workflows.",
-        kpis: [
-          { label: "Booking UX", value: "Interactive Cart" },
-          { label: "FX Engine", value: "Multi-Currency" },
-          { label: "Visuals", value: "GSAP Motion UI" }
-        ],
-        features: `
-          <div><strong style="color: var(--neon-amber);">✓ Live Currency Switcher:</strong> Automatically converts tour package pricing across USD, AED, GBP, and EUR for international travelers.</div>
-          <div><strong style="color: var(--neon-cyan);">✓ Package Configurator:</strong> Allows guests to customize private 4x4 dune bashing, VIP camp seating, and group sizes.</div>
-          <div><strong style="color: var(--neon-lime);">✓ Instant Confirmation:</strong> Generates structured booking summaries ready for immediate WhatsApp or email confirmation.</div>
-        `
+        desc: "Interactive tourism and booking web application featuring dynamic package selection and live multi-currency conversion.",
+        kpis: [{ label: "Booking UX", value: "Interactive Cart" }, { label: "FX Engine", value: "Multi-Currency" }, { label: "Visuals", value: "GSAP Motion UI" }],
+        features: `<div><strong>✓ Live Currency Switcher:</strong> Converts pricing across USD, AED, GBP, and EUR.</div>`
       }
     };
 
-    // Portfolio Category Filtering
     document.querySelectorAll('#portfolioFilters .filter-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         document.querySelectorAll('#portfolioFilters .filter-btn').forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
-
         document.querySelectorAll('#portfolioGrid .project-card').forEach(card => {
-          if (filter === 'all' || card.dataset.category === filter) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
+          card.style.display = (filter === 'all' || card.dataset.category === filter) ? 'flex' : 'none';
         });
       });
     });
 
-    // Modal Open / Close
     const modal = document.getElementById('projectModal');
     document.querySelectorAll('.open-modal-btn').forEach(btn => {
       btn.addEventListener('click', () => {
         const key = btn.dataset.project;
         const info = projectDetailsData[key];
         if (!info) return;
-
         document.getElementById('modalTag').textContent = info.tag;
         document.getElementById('modalTitle').textContent = info.title;
         document.getElementById('modalDesc').textContent = info.desc;
-
-        document.getElementById('modalKpis').innerHTML = info.kpis.map(k => `
-          <div class="modal-kpi">
-            <small>${k.label}</small>
-            <strong>${k.value}</strong>
-          </div>
-        `).join('');
-
+        document.getElementById('modalKpis').innerHTML = info.kpis.map(k => `<div class="modal-kpi"><small>${k.label}</small><strong>${k.value}</strong></div>`).join('');
         document.getElementById('modalFeatures').innerHTML = info.features;
         document.getElementById('modalWhatsappBtn').href = `https://wa.me/923215974749?text=Hi%20Sheheryar%2C%20I%20inspected%20your%20"${encodeURIComponent(info.title)}"%20project%20and%20want%20something%20similar%20built.`;
         modal.classList.add('open');
@@ -2266,92 +2278,55 @@
     document.getElementById('modalCloseFooter').addEventListener('click', closeModal);
     modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
 
-    /* =========================================================
-       2. INTERACTIVE NEON CONSTELLATION PARTICLE CANVAS
-    ========================================================= */
+    /* SUBTLE PARTICLE NETWORK CANVAS */
     const canvas = document.getElementById('neon-canvas');
     const ctx = canvas.getContext('2d');
     let cw, ch;
     const particles = [];
     const mouse = { x: -9999, y: -9999 };
-    const neonColors = ['#00f5ff', '#ff007f', '#8b5cf6', '#39ff14'];
+    const paletteColors = ['#2563eb', '#4f46e5', '#64748b', '#94a3b8'];
 
-    function resizeCanvas() {
-      cw = canvas.width = window.innerWidth;
-      ch = canvas.height = window.innerHeight;
-    }
+    function resizeCanvas() { cw = canvas.width = window.innerWidth; ch = canvas.height = window.innerHeight; }
     window.addEventListener('resize', resizeCanvas);
     resizeCanvas();
 
-    const particleCount = Math.min(75, Math.floor(window.innerWidth / 18));
+    const particleCount = Math.min(55, Math.floor(window.innerWidth / 24));
     for (let i = 0; i < particleCount; i++) {
       particles.push({
-        x: Math.random() * cw,
-        y: Math.random() * ch,
-        vx: (Math.random() - 0.5) * 0.65,
-        vy: (Math.random() - 0.5) * 0.65,
-        r: Math.random() * 2 + 1.2,
-        color: neonColors[i % neonColors.length]
+        x: Math.random() * cw, y: Math.random() * ch,
+        vx: (Math.random() - 0.5) * 0.4, vy: (Math.random() - 0.5) * 0.4,
+        r: Math.random() * 1.6 + 1, color: paletteColors[i % paletteColors.length]
       });
     }
 
     const cursorGlow = document.getElementById('cursor-glow');
     window.addEventListener('mousemove', (e) => {
-      mouse.x = e.clientX;
-      mouse.y = e.clientY;
-      cursorGlow.style.left = e.clientX + 'px';
-      cursorGlow.style.top = e.clientY + 'px';
+      mouse.x = e.clientX; mouse.y = e.clientY;
+      cursorGlow.style.left = e.clientX + 'px'; cursorGlow.style.top = e.clientY + 'px';
     });
 
     function animateCanvas() {
       ctx.clearRect(0, 0, cw, ch);
       for (let i = 0; i < particles.length; i++) {
         const p = particles[i];
-        p.x += p.vx;
-        p.y += p.vy;
-
+        p.x += p.vx; p.y += p.vy;
         if (p.x < 0 || p.x > cw) p.vx *= -1;
         if (p.y < 0 || p.y > ch) p.vy *= -1;
-
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-        ctx.fillStyle = p.color;
-        ctx.fill();
-
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fillStyle = p.color; ctx.fill();
         for (let j = i + 1; j < particles.length; j++) {
           const p2 = particles[j];
-          const dx = p.x - p2.x;
-          const dy = p.y - p2.y;
-          const dist = Math.hypot(dx, dy);
+          const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
           if (dist < 130) {
-            ctx.beginPath();
-            ctx.moveTo(p.x, p.y);
-            ctx.lineTo(p2.x, p2.y);
-            ctx.strokeStyle = `rgba(0, 245, 255, ${(1 - dist / 130) * 0.16})`;
-            ctx.lineWidth = 1;
-            ctx.stroke();
+            ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p2.x, p2.y);
+            ctx.strokeStyle = `rgba(37, 99, 235, ${(1 - dist / 130) * 0.14})`; ctx.lineWidth = 1; ctx.stroke();
           }
-        }
-
-        const mdx = p.x - mouse.x;
-        const mdy = p.y - mouse.y;
-        const mDist = Math.hypot(mdx, mdy);
-        if (mDist < 170) {
-          ctx.beginPath();
-          ctx.moveTo(p.x, p.y);
-          ctx.lineTo(mouse.x, mouse.y);
-          ctx.strokeStyle = `rgba(255, 0, 127, ${(1 - mDist / 170) * 0.35})`;
-          ctx.lineWidth = 1.2;
-          ctx.stroke();
         }
       }
       requestAnimationFrame(animateCanvas);
     }
     animateCanvas();
 
-    /* =========================================================
-       3. DYNAMIC TYPEWRITER EFFECT
-    ========================================================= */
+    /* TYPEWRITER */
     const phrases = [
       "Multi-Role Cloud CRMs & Real-Time Portals...",
       "Meta Ads Funnels & US Lead Gen Pages...",
@@ -2360,130 +2335,62 @@
     ];
     let pIdx = 0, cIdx = 0, deleting = false;
     const typeEl = document.getElementById('typewriter-text');
-
     function runTypewriter() {
       const current = phrases[pIdx];
       if (!deleting) {
         typeEl.textContent = current.slice(0, ++cIdx);
-        if (cIdx === current.length) {
-          deleting = true;
-          setTimeout(runTypewriter, 1800);
-          return;
-        }
+        if (cIdx === current.length) { deleting = true; setTimeout(runTypewriter, 1800); return; }
       } else {
         typeEl.textContent = current.slice(0, --cIdx);
-        if (cIdx === 0) {
-          deleting = false;
-          pIdx = (pIdx + 1) % phrases.length;
-        }
+        if (cIdx === 0) { deleting = false; pIdx = (pIdx + 1) % phrases.length; }
       }
       setTimeout(runTypewriter, deleting ? 32 : 58);
     }
     runTypewriter();
 
-    /* =========================================================
-       4. INTERACTIVE HOLOGRAM CONSOLE SWITCHER & 3D TILT
-    ========================================================= */
-    const consoleModes = {
-      crm: {
-        m1L: "ACTIVE USER ROLES", m1V: "Admin / Agent / Buyer",
-        m2L: "SYNC ARCHITECTURE", m2V: "Real-Time Cloud",
-        m3L: "DUPLICATE PROTECTION", m3V: "Per-Buyer Lock",
-        m4L: "PAYROLL ENGINE", m4V: "Auto PKR Calc",
-        code: `<div><span class="kw">const</span> <span class="fn">hotlineCloudCRM</span> = <span class="kw">async</span> (role) =&gt; {</div>
-               <div>&nbsp;&nbsp;<span class="kw">await</span> enforceRBAC(role, [<span class="str">"Admin"</span>, <span class="str">"Agent"</span>, <span class="str">"Buyer"</span>]);</div>
-               <div>&nbsp;&nbsp;<span class="kw">await</span> validatePerBuyerDuplicate(lead.phone);</div>
-               <div>&nbsp;&nbsp;<span class="kw">return</span> syncWeeklyPKRPayroll();</div>
-               <div>};</div>`
-      },
-      funnels: {
-        m1L: "US VERTICALS", m1V: "Auto / Home / MVA",
-        m2L: "CALL ATTRIBUTION", m2V: "Ringba Wired",
-        m3L: "LOAD VELOCITY", m3V: "0.4s Static Edge",
-        m4L: "WEBHOOK DELIVERY", m4V: "Instant Sync",
-        code: `<div><span class="kw">const</span> <span class="fn">captureUSLead</span> = <span class="kw">async</span> (zipCode) =&gt; {</div>
-               <div>&nbsp;&nbsp;<span class="kw">const</span> carriers = matchRateComparison(zipCode);</div>
-               <div>&nbsp;&nbsp;<span class="kw">await</span> fireMetaCAPIAndRingbaTag(carriers);</div>
-               <div>&nbsp;&nbsp;<span class="kw">return</span> dispatchToBuyerCRM();</div>
-               <div>};</div>`
-      },
-      ai: {
-        m1L: "EXTENSION MODE", m1V: "100% Serverless",
-        m2L: "AUDIO STREAM", m2V: "Headset + System",
-        m3L: "REBUTTAL LATENCY", m3V: "< 1.0 Second",
-        m4L: "DIALER COMPATIBILITY", m4V: "VICIdial / Web",
-        code: `<div><span class="kw">const</span> <span class="fn">aiSalesCopilot</span> = <span class="kw">async</span> (audioStream) =&gt; {</div>
-               <div>&nbsp;&nbsp;<span class="kw">const</span> objection = <span class="kw">await</span> transcribeLiveCall(audioStream);</div>
-               <div>&nbsp;&nbsp;<span class="kw">const</span> rebuttal = generateWinningResponse(objection);</div>
-               <div>&nbsp;&nbsp;<span class="kw">return</span> renderAgentCaptionOverlay(rebuttal);</div>
-               <div>};</div>`
-      },
-      corp: {
-        m1L: "DEPLOYED BRANDS", m1V: "Voxscale / Hotline",
-        m2L: "REAL ESTATE", m2V: "Al-Makkah Portal",
-        m3L: "BOOKING & FX", m3V: "Desert Safari App",
-        m4L: "HOSTING STACK", m4V: "GitHub / Firebase",
-        code: `<div><span class="kw">const</span> <span class="fn">shipBrandPlatform</span> = (clientSpecs) =&gt; {</div>
-               <div>&nbsp;&nbsp;<span class="kw">const</span> ui = craftBespokeInterface(clientSpecs);</div>
-               <div>&nbsp;&nbsp;wireWhatsAppAndEmailLeads(ui);</div>
-               <div>&nbsp;&nbsp;<span class="kw">return</span> deployZeroMaintenanceHTML(ui);</div>
-               <div>};</div>`
-      }
-    };
-
-    document.querySelectorAll('#consoleTabs .c-tab').forEach(tab => {
-      tab.addEventListener('click', () => {
-        document.querySelectorAll('#consoleTabs .c-tab').forEach(t => t.classList.remove('active'));
-        tab.classList.add('active');
-        const data = consoleModes[tab.dataset.mode];
-        document.getElementById('m1Label').textContent = data.m1L;
-        document.getElementById('m1Val').textContent = data.m1V;
-        document.getElementById('m2Label').textContent = data.m2L;
-        document.getElementById('m2Val').textContent = data.m2V;
-        document.getElementById('m3Label').textContent = data.m3L;
-        document.getElementById('m3Val').textContent = data.m3V;
-        document.getElementById('m4Label').textContent = data.m4L;
-        document.getElementById('m4Val').textContent = data.m4V;
-        document.getElementById('consoleCode').innerHTML = data.code;
+    /* SKILL SHOWCASE */
+    (() => {
+      const box = document.getElementById('holoConsole');
+      const tabs = box.querySelectorAll('.sk-tab'), panes = box.querySelectorAll('.sk-pane');
+      let cur = 0;
+      const show = n => {
+        cur = n;
+        tabs.forEach((t, i) => { t.classList.toggle('active', i === n); t.setAttribute('aria-pressed', i === n); });
+        panes.forEach((p, i) => p.classList.toggle('active', i === n));
+      };
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => show(i));
+        t.querySelector('b').addEventListener('animationend', () => show((cur + 1) % tabs.length));
       });
-    });
+    })();
 
     const holoConsole = document.getElementById('holoConsole');
     holoConsole.addEventListener('mousemove', (e) => {
       const rect = holoConsole.getBoundingClientRect();
       const x = (e.clientX - rect.left) / rect.width - 0.5;
       const y = (e.clientY - rect.top) / rect.height - 0.5;
-      holoConsole.style.transform = `perspective(1000px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg)`;
+      holoConsole.style.transform = `perspective(1000px) rotateY(${x * 6}deg) rotateX(${-y * 6}deg)`;
     });
-    holoConsole.addEventListener('mouseleave', () => {
-      holoConsole.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)';
-    });
+    holoConsole.addEventListener('mouseleave', () => { holoConsole.style.transform = 'perspective(1000px) rotateY(0deg) rotateX(0deg)'; });
 
-    /* =========================================================
-       5. INTERACTIVE ROI & FUNNEL SIMULATOR
-    ========================================================= */
+    /* SIMULATOR */
     const trafficSlider = document.getElementById('trafficSlider');
     const dealSlider = document.getElementById('dealSlider');
     let stackMultiplier = 3.2;
-
     function recalcSimulator() {
       const traffic = Number(trafficSlider.value);
       const deal = Number(dealSlider.value);
       document.getElementById('trafficVal').textContent = traffic.toLocaleString() + ' Visitors';
       document.getElementById('dealVal').textContent = '$' + deal.toLocaleString();
-
       const leads = Math.round(traffic * 0.02 * stackMultiplier);
       const liftPct = Math.round((stackMultiplier - 1) * 100);
       const estRevenue = Math.round(leads * 0.20 * deal);
-
       document.getElementById('projLeads').textContent = leads.toLocaleString();
       document.getElementById('projLift').textContent = '+' + liftPct + '%';
       document.getElementById('projRev').textContent = '$' + estRevenue.toLocaleString() + ' / mo';
     }
-
     trafficSlider.addEventListener('input', recalcSimulator);
     dealSlider.addEventListener('input', recalcSimulator);
-
     document.querySelectorAll('#stackPills .sim-pill').forEach(pill => {
       pill.addEventListener('click', () => {
         document.querySelectorAll('#stackPills .sim-pill').forEach(p => p.classList.remove('active'));
@@ -2494,9 +2401,7 @@
     });
     recalcSimulator();
 
-    /* =========================================================
-       6. COPY TO CLIPBOARD & DIRECT BRIEF SUBMISSION
-    ========================================================= */
+    /* COPY & BRIEF */
     function triggerToast(message) {
       const toast = document.getElementById('neon-toast');
       document.getElementById('toast-msg').textContent = message;
@@ -2504,61 +2409,33 @@
       clearTimeout(window.__toastT);
       window.__toastT = setTimeout(() => toast.classList.remove('show'), 2800);
     }
-
     document.querySelectorAll('.copy-btn').forEach(btn => {
       btn.addEventListener('click', async () => {
         const val = btn.dataset.copy;
-        try {
-          await navigator.clipboard.writeText(val);
-        } catch (err) {
-          const tmp = document.createElement('textarea');
-          tmp.value = val;
-          document.body.appendChild(tmp);
-          tmp.select();
-          document.execCommand('copy');
-          tmp.remove();
-        }
+        try { await navigator.clipboard.writeText(val); } catch (e) {}
         triggerToast(`Copied: ${val}`);
       });
     });
-
     document.getElementById('projectBriefForm').addEventListener('submit', (e) => {
       e.preventDefault();
       const name = document.getElementById('clientName').value.trim();
       const contact = document.getElementById('clientContact').value.trim();
       const service = document.getElementById('serviceType').value;
       const details = document.getElementById('projectDetails').value.trim();
-
       const msg = `Assalam o Alaikum Sheheryar,%0A%0A*New Project Inquiry*%0A• *Name:* ${encodeURIComponent(name)}%0A• *Contact:* ${encodeURIComponent(contact)}%0A• *Solution:* ${encodeURIComponent(service)}%0A• *Requirements:* ${encodeURIComponent(details)}`;
       window.open(`https://wa.me/923215974749?text=${msg}`, '_blank');
       triggerToast('Opening WhatsApp with your project brief...');
     });
-
     document.getElementById('sendEmailBriefBtn').addEventListener('click', () => {
       const name = document.getElementById('clientName').value.trim() || 'Prospective Client';
       const contact = document.getElementById('clientContact').value.trim() || 'Not specified';
       const service = document.getElementById('serviceType').value;
       const details = document.getElementById('projectDetails').value.trim() || 'Looking to discuss a custom project.';
-
-      const subject = encodeURIComponent(`Project Inquiry: ${service} — ${name}`);
-      const body = encodeURIComponent(`Hi Sheheryar,
-
-Name: ${name}
-Contact: ${contact}
-Service Needed: ${service}
-
-Requirements:
-${details}
-
-Best regards,
-${name}`);
-      window.location.href = `mailto:sheheryarsajid9@gmail.com?subject=${subject}&body=${body}`;
-      triggerToast('Opening email client to sheheryarsajid9@gmail.com...');
+      window.location.href = `mailto:sheheryarsajid9@gmail.com?subject=${encodeURIComponent('Project Inquiry: ' + service + ' — ' + name)}&body=${encodeURIComponent('Name: ' + name + '\nContact: ' + contact + '\nService: ' + service + '\n\n' + details)}`;
+      triggerToast('Opening email client...');
     });
 
-    /* =========================================================
-       7. BUTTON RIPPLES & GSAP SCROLL CHOREOGRAPHY
-    ========================================================= */
+    /* RIPPLES & SCROLL PROGRESS */
     document.querySelectorAll('.ripple-el').forEach(el => {
       el.addEventListener('click', function(e) {
         const rect = this.getBoundingClientRect();
@@ -2569,41 +2446,20 @@ ${name}`);
         span.style.left = (e.clientX - rect.left - size / 2) + 'px';
         span.style.top = (e.clientY - rect.top - size / 2) + 'px';
         this.appendChild(span);
-        setTimeout(() => span.remove(), 700);
+        setTimeout(() => span.remove(), 600);
       });
     });
-
-    gsap.registerPlugin(ScrollTrigger);
 
     window.addEventListener('scroll', () => {
       const sTop = window.scrollY;
       const dHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = dHeight > 0 ? (sTop / dHeight) * 100 : 0;
-      document.getElementById('scroll-beam').style.width = pct + '%';
+      document.getElementById('scroll-beam').style.width = (dHeight > 0 ? (sTop / dHeight) * 100 : 0) + '%';
       document.getElementById('navbar').classList.toggle('scrolled', sTop > 40);
     });
 
-    gsap.from('.hero-reveal', {
-      y: 40,
-      opacity: 0,
-      duration: 0.95,
-      stagger: 0.16,
-      ease: 'power3.out'
-    });
-
-    gsap.utils.toArray('.scroll-reveal').forEach(el => {
-      gsap.from(el, {
-        y: 42,
-        opacity: 0,
-        duration: 0.85,
-        ease: 'power3.out',
-        scrollTrigger: {
-          trigger: el,
-          start: 'top 86%',
-          once: true
-        }
-      });
-    });
+    if (typeof gsap !== 'undefined') {
+      gsap.from('.hero-reveal', { y: 26, opacity: 0, duration: 0.75, stagger: 0.12, ease: 'power3.out' });
+    }
   </script>
 </body>
 </html>
